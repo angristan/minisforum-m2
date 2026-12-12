@@ -1,0 +1,20 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='326' viewBox='0 0 860 326'>
+<rect width='860' height='326' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>SSD latency at queue depth 1 (mean completion latency)</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>fio 3.42, io_uring, O_DIRECT, one outstanding 4 KiB request</text>
+<text x='283.8' y='97.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4K random read, LUKS, default</text>
+<rect x='293.8' y='80' width='476.2' height='26' rx='3' fill='#2563eb'/>
+<text x='778.0' y='97.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>97.4 µs</text>
+<text x='283.8' y='133.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4K random read, LUKS, no work queues</text>
+<rect x='293.8' y='116' width='393.2' height='26' rx='3' fill='#dc2626'/>
+<text x='695.0' y='133.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>80.4 µs</text>
+<text x='283.8' y='169.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4K random read, Raw device</text>
+<rect x='293.8' y='152' width='260.0' height='26' rx='3' fill='#16a34a'/>
+<text x='561.8' y='169.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>53.2 µs</text>
+<text x='283.8' y='215.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4K random write, LUKS, default</text>
+<rect x='293.8' y='198' width='229.6' height='26' rx='3' fill='#2563eb'/>
+<text x='531.4' y='215.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>47.0 µs</text>
+<text x='283.8' y='251.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4K random write, LUKS, no work queues</text>
+<rect x='293.8' y='234' width='65.7' height='26' rx='3' fill='#dc2626'/>
+<text x='367.5' y='251.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>13.4 µs</text>
+</svg>

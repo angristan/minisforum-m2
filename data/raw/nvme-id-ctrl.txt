@@ -1,0 +1,137 @@
+NVME Identify Controller:
+vid       : 0x2646
+ssvid     : 0x2646
+sn        : [REDACTED]
+mn        : KINGSTON OM8TAP41024K1-A00              
+fr        : P4ER3B31
+rab       : 4
+ieee      : 0026b7
+cmic      : 0
+mdts      : 6
+cntlid    : 0
+ver       : 0x20000
+rtd3r     : 0x186a0
+rtd3e     : 0x1e8480
+oaes      : 0
+ctratt    : 0x2
+rrls      : 0
+bpcap     : 0
+nssl      : 0
+plsi      : 2
+cntrltype : 1
+fguid     : 00000000-0000-0000-0000-000000000000
+crdt1     : 0
+crdt2     : 0
+crdt3     : 0
+crcap     : 0
+nvmsr     : 0
+vwci      : 0
+mec       : 0
+oacs      : 0x17
+acl       : 3
+aerl      : 3
+frmw      : 0x12
+lpa       : 0x2
+elpe      : 3
+npss      : 4
+avscc     : 0x1
+apsta     : 0x1
+wctemp    : 359
+cctemp    : 363
+mtfa      : 300
+hmpre     : 16384
+hmmin     : 16384
+tnvmcap   : 1024209543168
+unvmcap   : 0
+rpmbs     : 0
+edstt     : 5
+dsto      : 0
+fwug      : 1
+kas       : 0
+hctma     : 0x1
+mntmt     : 0
+mxtmt     : 363
+sanicap   : 0
+hmminds   : 1024
+hmmaxd    : 16
+nsetidmax : 0
+endgidmax : 0
+anatt     : 0
+anacap    : 0
+anagrpmax : 0
+nanagrpid : 0
+pels      : 0
+domainid  : 0
+kpioc     : 0
+mptfawr   : 0
+megcap    : 0
+tmpthha   : 0
+cqt       : 0
+sqes      : 0x66
+cqes      : 0x44
+maxcmd    : 256
+nn        : 1
+oncs      : 0x56
+fuses     : 0
+fna       : 0
+vwc       : 0x7
+awun      : 255
+awupf     : 0
+icsvscc   : 1
+nwpc      : 0
+acwu      : 0
+ocfs      : 0
+sgls      : 0
+mnan      : 0
+maxdna    : 0
+maxcna    : 0
+oaqd      : 0
+rhiri     : 0
+hirt      : 0
+cmmrtd    : 0
+nmmrtd    : 0
+minmrtg   : 0
+maxmrtg   : 0
+trattr    : 0
+mcudmq    : 0
+mnsudmq   : 0
+mcmr      : 0
+nmcmr     : 0
+mcdqpc    : 0
+subnqn    : [REDACTED]
+ioccsz    : 0
+iorcsz    : 0
+icdoff    : 0
+fcatt     : 0
+msdbd     : 0
+ofcs      : 0
+ps      0 : mp:5.00W operational enlat:1 exlat:1 rrt:0 rrl:0
+            rwt:0 rwl:0 idle_power:- active_power:-
+            active_power_workload:-
+            emergency power fail recovery time: -
+            forced quiescence vault time: 50 (unit: 100 milliseconds)
+            emergency power fail vault time: -
+ps      1 : mp:3.00W operational enlat:10 exlat:10 rrt:1 rrl:1
+            rwt:1 rwl:1 idle_power:- active_power:-
+            active_power_workload:-
+            emergency power fail recovery time: -
+            forced quiescence vault time: 50 (unit: 100 milliseconds)
+            emergency power fail vault time: -
+ps      2 : mp:1.50W operational enlat:50 exlat:50 rrt:2 rrl:2
+            rwt:2 rwl:2 idle_power:- active_power:-
+            active_power_workload:-
+            emergency power fail recovery time: -
+            forced quiescence vault time: 50 (unit: 100 milliseconds)
+            emergency power fail vault time: -
+ps      3 : mp:0.05W non-operational enlat:5000 exlat:10000 rrt:3 rrl:3
+            rwt:3 rwl:3 idle_power:- active_power:-
+            active_power_workload:-
+            emergency power fail recovery time: -
+            forced quiescence vault time: 50 (unit: 100 milliseconds)
+            emergency power fail vault time: -
+ps      4 : mp:0.0025W non-operational enlat:5000 exlat:45000 rrt:4 rrl:4
+            rwt:4 rwl:4 idle_power:- active_power:-
+            active_power_workload:-
+            emergency power fail recovery time: -
+            forced quiescence vault time: 50 (unit: 100 milliseconds)
+            emergency power fail vault time: -

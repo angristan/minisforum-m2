@@ -1,0 +1,20 @@
+-[0000:00]-+-00.0  Intel Corporation Core Ultra Processors (Series 3) PTL-H484
+           +-02.0  Intel Corporation Panther Lake [Intel Graphics]
+           +-06.0-[01]----00.0  Kingston Technology Company, Inc. OM8TAP4 PCIe 4 NVMe SSD (QLC) (DRAM-less)
+           +-07.0-[02-2b]--
+           +-0a.0  Intel Corporation Core Ultra Processors (Series 3) Crashlog and Telemetry
+           +-0b.0  Intel Corporation Core Ultra Processors (Series 3) NPU
+           +-0d.0  Intel Corporation Core Ultra Processors (Series 3) Type-C Subsystem xHCI
+           +-0d.3  Intel Corporation Core Ultra Processors (Series 3) Thunderbolt DMA1
+           +-14.0  Intel Corporation Core Ultra Processors (Series 3) Standalone xHCI Controller
+           +-14.2  Intel Corporation Core Ultra Processors (Series 3) Shared SRAM
+           +-15.0  Intel Corporation Core Ultra Processors (Series 3) I2C #0
+           +-16.0  Intel Corporation Core Ultra Processors (Series 3) CSME HECI #1 (CSE)
+           +-18.0  Intel Corporation Core Ultra Processors (Series 3) CSME HECI #1
+           +-1c.0-[2c]----00.0  Realtek Semiconductor Co., Ltd. RTL8125 2.5GbE Controller
+           +-1c.1-[2d]----00.0  Realtek Semiconductor Co., Ltd. RTL8125 2.5GbE Controller
+           +-1c.3-[2e]----00.0  Intel Corporation Wi-Fi 7(802.11be) AX1775*/AX1790*/BE20*/BE401/BE1750* 2x2
+           +-1f.0  Intel Corporation Core Ultra Processors (Series 3) eSPI
+           +-1f.3  Intel Corporation Core Ultra Processors (Series 3) HD Audio
+           +-1f.4  Intel Corporation Core Ultra Processors (Series 3) SMBus
+           \-1f.5  Intel Corporation Core Ultra Processors (Series 3) SPI (flash) Controller

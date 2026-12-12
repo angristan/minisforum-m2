@@ -1,0 +1,43 @@
+stress-ng: debug: [113398] invoked with '/nix/store/p6vmykc7d1klwb2zhybydq843i1mcwkz-stress-ng-0.22.02/bin/stress-ng --stream 1 --stream-l3-size 64M --timeout 20 --metrics -v' by user 1000 'user'
+stress-ng: debug: [113398] stress-ng 0.22.02
+stress-ng: debug: [113398] system: Linux host 7.3.8 #1-NixOS SMP PREEMPT_DYNAMIC @1796516357 x86_64, gcc 16.2.0, glibc 2.44, little endian
+stress-ng: debug: [113398] RAM total: 30.9G, RAM free: 24.7G, swap free: 15.4G
+stress-ng: debug: [113398] temporary file path: '/home/user/m2-data/bench', filesystem type: ext4 (230688676 blocks available, /dev/dm-0)
+stress-ng: debug: [113398] CPUs have 6 idle states: C0, C1, C1E, C6S, C10, POLL
+stress-ng: debug: [113398] 16 processors online, 16 processors configured
+stress-ng: info:  [113398] setting to a 20 secs run per stressor
+stress-ng: debug: [113398] CPU data cache: L1: 32K, L2: 4096K, L3: 18432K
+stress-ng: debug: [113398] shared cache allocate: shared cache buffer size: 18432K
+stress-ng: info:  [113398] dispatching hogs: 1 stream
+stress-ng: info:  [113398] note: 16 cpus have scaling governors set to powersave and this may impact performance; setting /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor to 'performance' may improve performance
+stress-ng: debug: [113398] global: 3 settings:
+stress-ng: debug: [113398]  metrics              true 
+stress-ng: debug: [113398]  timeout              20
+stress-ng: debug: [113398]  verbose              true 
+stress-ng: debug: [113398] starting stressor
+stress-ng: debug: [113398] 1 stressor started
+stress-ng: debug: [113401] stream: [113401] started (instance 0 on CPU 9)
+stress-ng: debug: [113401] stream: 1 setting:
+stress-ng: debug: [113401]  stream-l3-size       64.0M 
+stress-ng: info:  [113401] stream: using cache size of 65536K
+stress-ng: info:  [113401] stream: stressor loosely based on a variant of the STREAM benchmark code
+stress-ng: info:  [113401] stream: do NOT submit any of these results to the STREAM benchmark results
+stress-ng: info:  [113401] stream: using 3 cache sized buffers for stream operations, total 196608K per stream instance
+stress-ng: info:  [113401] stream: memory rate: 17799.32 MB read/sec, 11866.21 MB write/sec, 1555.33 double precision Mflop/sec (instance 0)
+stress-ng: debug: [113401] stream: [113401] exited (instance 0 on CPU 0)
+stress-ng: debug: [113398] stream: [113401] terminated (success)
+stress-ng: debug: [113398] metrics-check: all stressor metrics validated and sane
+stress-ng: metrc: [113398] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s CPU used per       RSS Max
+stress-ng: metrc: [113398]                           (secs)    (secs)    (secs)   (real time) (usr+sys time) instance (%)          (KB)
+stress-ng: metrc: [113398] stream              914     20.05     19.90      0.10        45.59          45.71        99.75        199492
+stress-ng: metrc: [113398] miscellaneous metrics:
+stress-ng: metrc: [113398] stream             17799.32 MB per sec memory read rate (harmonic mean of 1 instance)
+stress-ng: metrc: [113398] stream             11866.21 MB per sec memory write rate (harmonic mean of 1 instance)
+stress-ng: metrc: [113398] stream              1555.33 Mflop per sec (double precision) compute rate (harmonic mean of 1 instance)
+stress-ng: metrc: [113398] stream             49152.00 pages mmapped (geometric mean of 1 instance)
+stress-ng: metrc: [113398] stream                 0.00 % pages swapped (geometric mean of 1 instance)
+stress-ng: info:  [113398] skipped: 0
+stress-ng: info:  [113398] passed: 1: stream (1)
+stress-ng: info:  [113398] failed: 0
+stress-ng: info:  [113398] metrics untrustworthy: 0
+stress-ng: info:  [113398] successful run completed in 20.05 secs

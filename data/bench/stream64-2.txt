@@ -1,0 +1,47 @@
+stress-ng: debug: [113802] invoked with '/nix/store/p6vmykc7d1klwb2zhybydq843i1mcwkz-stress-ng-0.22.02/bin/stress-ng --stream 2 --stream-l3-size 64M --timeout 20 --metrics -v' by user 1000 'user'
+stress-ng: debug: [113802] stress-ng 0.22.02
+stress-ng: debug: [113802] system: Linux host 7.3.8 #1-NixOS SMP PREEMPT_DYNAMIC @1796516357 x86_64, gcc 16.2.0, glibc 2.44, little endian
+stress-ng: debug: [113802] RAM total: 30.9G, RAM free: 24.7G, swap free: 15.4G
+stress-ng: debug: [113802] temporary file path: '/home/user/m2-data/bench', filesystem type: ext4 (230688675 blocks available, /dev/dm-0)
+stress-ng: debug: [113802] CPUs have 6 idle states: C0, C1, C1E, C6S, C10, POLL
+stress-ng: debug: [113802] 16 processors online, 16 processors configured
+stress-ng: info:  [113802] setting to a 20 secs run per stressor
+stress-ng: debug: [113802] CPU data cache: L1: 32K, L2: 4096K, L3: 18432K
+stress-ng: debug: [113802] shared cache allocate: shared cache buffer size: 18432K
+stress-ng: info:  [113802] dispatching hogs: 2 stream
+stress-ng: info:  [113802] note: 16 cpus have scaling governors set to powersave and this may impact performance; setting /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor to 'performance' may improve performance
+stress-ng: debug: [113802] global: 3 settings:
+stress-ng: debug: [113802]  metrics              true 
+stress-ng: debug: [113802]  timeout              20
+stress-ng: debug: [113802]  verbose              true 
+stress-ng: debug: [113802] starting stressor
+stress-ng: debug: [113802] 2 stressors started
+stress-ng: debug: [113803] stream: [113803] started (instance 0 on CPU 11)
+stress-ng: debug: [113804] stream: [113804] started (instance 1 on CPU 5)
+stress-ng: debug: [113803] stream: 1 setting:
+stress-ng: debug: [113803]  stream-l3-size       64.0M 
+stress-ng: info:  [113803] stream: using cache size of 65536K
+stress-ng: info:  [113803] stream: stressor loosely based on a variant of the STREAM benchmark code
+stress-ng: info:  [113803] stream: do NOT submit any of these results to the STREAM benchmark results
+stress-ng: info:  [113803] stream: using 3 cache sized buffers for stream operations, total 98304K per stream instance
+stress-ng: info:  [113804] stream: memory rate: 10335.44 MB read/sec, 6890.29 MB write/sec, 903.12 double precision Mflop/sec (instance 1)
+stress-ng: info:  [113803] stream: memory rate: 10246.88 MB read/sec, 6831.25 MB write/sec, 895.39 double precision Mflop/sec (instance 0)
+stress-ng: debug: [113804] stream: [113804] exited (instance 1 on CPU 1)
+stress-ng: debug: [113802] stream: [113804] terminated (success)
+stress-ng: debug: [113803] stream: [113803] exited (instance 0 on CPU 2)
+stress-ng: debug: [113802] stream: [113803] terminated (success)
+stress-ng: debug: [113802] metrics-check: all stressor metrics validated and sane
+stress-ng: metrc: [113802] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s CPU used per       RSS Max
+stress-ng: metrc: [113802]                           (secs)    (secs)    (secs)   (real time) (usr+sys time) instance (%)          (KB)
+stress-ng: metrc: [113802] stream             2119     20.02     39.89      0.06       105.87          53.03        99.81        100916
+stress-ng: metrc: [113802] miscellaneous metrics:
+stress-ng: metrc: [113802] stream             10290.97 MB per sec memory read rate (harmonic mean of 2 instances)
+stress-ng: metrc: [113802] stream              6860.65 MB per sec memory write rate (harmonic mean of 2 instances)
+stress-ng: metrc: [113802] stream               899.24 Mflop per sec (double precision) compute rate (harmonic mean of 2 instances)
+stress-ng: metrc: [113802] stream             24576.00 pages mmapped (geometric mean of 2 instances)
+stress-ng: metrc: [113802] stream                 0.00 % pages swapped (geometric mean of 2 instances)
+stress-ng: info:  [113802] skipped: 0
+stress-ng: info:  [113802] passed: 2: stream (2)
+stress-ng: info:  [113802] failed: 0
+stress-ng: info:  [113802] metrics untrustworthy: 0
+stress-ng: info:  [113802] successful run completed in 20.02 secs

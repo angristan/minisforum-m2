@@ -1,0 +1,21 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='346' viewBox='0 0 860 346'>
+<rect width='860' height='346' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Multi-thread speed by core cluster</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>7-Zip 26.04 benchmark, each cluster alone, then all cores together (45 W sustained limit)</text>
+<text x='180.20000000000002' y='97.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4 P-cores (cpu0-3)</text>
+<rect x='190.20000000000002' y='80' width='195.4' height='26' rx='3' fill='#2563eb'/>
+<text x='393.6' y='97.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>38,230 MIPS</text>
+<text x='180.20000000000002' y='133.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>8 E-cores (cpu4-11)</text>
+<rect x='190.20000000000002' y='116' width='258.2' height='26' rx='3' fill='#16a34a'/>
+<text x='456.4' y='133.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>50,528 MIPS</text>
+<text x='180.20000000000002' y='169.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4 LP E-cores (cpu12-15)</text>
+<rect x='190.20000000000002' y='152' width='111.2' height='26' rx='3' fill='#d97706'/>
+<text x='309.4' y='169.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>21,761 MIPS</text>
+<text x='180.20000000000002' y='215.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Sum of the three runs</text>
+<rect x='190.20000000000002' y='198' width='564.8' height='26' rx='3' fill='#9ca3af'/>
+<text x='763.0' y='215.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>110,519 MIPS</text>
+<text x='180.20000000000002' y='251.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>All 16 cores at once</text>
+<rect x='190.20000000000002' y='234' width='435.1' height='26' rx='3' fill='#dc2626'/>
+<text x='633.3' y='251.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>85,131 MIPS</text>
+<text x='20' y='330' font-size='11.5' fill='#666' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Each cluster alone gets the whole power budget. Together they share 45 W, so the total is lower than the sum.</text>
+</svg>

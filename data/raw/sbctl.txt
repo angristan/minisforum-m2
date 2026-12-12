@@ -1,0 +1,5 @@
+Installed:	✓ sbctl is installed
+Owner GUID:	[UUID REDACTED]
+Setup Mode:	✓ Disabled
+Secure Boot:	✓ Enabled
+Vendor Keys:	microsoft builtin-db builtin-KEK

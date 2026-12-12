@@ -1,0 +1,27 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='382' viewBox='0 0 860 382'>
+<rect width='860' height='382' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.5 GbE throughput (RTL8125, first port)</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>iperf3 3.21, 20 s per test, against a second 2.5 GbE host through one switch, MTU 1500</text>
+<text x='246.8' y='97.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>TCP 1 stream, into the M2</text>
+<rect x='256.8' y='80' width='475.1' height='26' rx='3' fill='#2563eb'/>
+<text x='739.9' y='97.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.35 Gbit/s</text>
+<text x='246.8' y='133.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>TCP 1 stream, out of the M2</text>
+<rect x='256.8' y='116' width='475.1' height='26' rx='3' fill='#16a34a'/>
+<text x='739.9' y='133.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.35 Gbit/s</text>
+<text x='246.8' y='169.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>TCP 4 streams, into the M2</text>
+<rect x='256.8' y='152' width='475.1' height='26' rx='3' fill='#2563eb'/>
+<text x='739.9' y='169.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.35 Gbit/s</text>
+<text x='246.8' y='205.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>TCP 4 streams, out of the M2</text>
+<rect x='256.8' y='188' width='477.1' height='26' rx='3' fill='#16a34a'/>
+<text x='741.9' y='205.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.36 Gbit/s</text>
+<text x='246.8' y='241.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>TCP bidirectional, into the M2</text>
+<rect x='256.8' y='224' width='475.1' height='26' rx='3' fill='#2563eb'/>
+<text x='739.9' y='241.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.35 Gbit/s</text>
+<text x='246.8' y='277.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>TCP bidirectional, out of the M2</text>
+<rect x='256.8' y='260' width='475.1' height='26' rx='3' fill='#16a34a'/>
+<text x='739.9' y='277.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.35 Gbit/s</text>
+<text x='246.8' y='313.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>UDP 2.4 Gbit/s, into the M2</text>
+<rect x='256.8' y='296' width='483.2' height='26' rx='3' fill='#2563eb'/>
+<text x='748.0' y='313.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.39 Gbit/s</text>
+<text x='20' y='366' font-size='11.5' fill='#666' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.5 GbE carries at most about 2.37 Gbit/s of TCP payload at MTU 1500, so every test is at line rate.</text>
+</svg>

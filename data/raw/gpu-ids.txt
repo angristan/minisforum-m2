@@ -1,0 +1,4 @@
+"/sys/class/drm/card0/device/vendor 0x8086"
+"/sys/class/drm/card0/device/device 0xb0a0"
+"/sys/class/drm/card0/device/subsystem_vendor 0x8086"
+"/sys/class/drm/card0/device/subsystem_device 0x0000"

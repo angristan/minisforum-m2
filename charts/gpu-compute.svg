@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='398' viewBox='0 0 860 398'>
+<rect width='860' height='398' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Integrated GPU peak compute (Xe3, 4 Xe cores, 2.45 GHz)</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>clpeak, OpenCL, Intel compute runtime 26.40; best vector width per data type</text>
+<text x='180.20000000000002' y='97.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>FP64</text>
+<rect x='190.20000000000002' y='80' width='8.0' height='26' rx='3' fill='#7c3aed'/>
+<text x='206.2' y='97.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0.16 TFLOPS / TOPS</text>
+<text x='180.20000000000002' y='133.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>INT32</text>
+<rect x='190.20000000000002' y='116' width='42.7' height='26' rx='3' fill='#7c3aed'/>
+<text x='240.9' y='133.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0.83 TFLOPS / TOPS</text>
+<text x='180.20000000000002' y='169.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>FP32</text>
+<rect x='190.20000000000002' y='152' width='128.2' height='26' rx='3' fill='#7c3aed'/>
+<text x='326.4' y='169.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.49 TFLOPS / TOPS</text>
+<text x='180.20000000000002' y='205.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>FP16 × FP16 + FP32</text>
+<rect x='190.20000000000002' y='188' width='125.6' height='26' rx='3' fill='#7c3aed'/>
+<text x='323.8' y='205.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2.44 TFLOPS / TOPS</text>
+<text x='180.20000000000002' y='241.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>FP16</text>
+<rect x='190.20000000000002' y='224' width='252.3' height='26' rx='3' fill='#7c3aed'/>
+<text x='450.5' y='241.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4.9 TFLOPS / TOPS</text>
+<text x='180.20000000000002' y='277.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>INT16</text>
+<rect x='190.20000000000002' y='260' width='244.0' height='26' rx='3' fill='#7c3aed'/>
+<text x='442.2' y='277.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4.74 TFLOPS / TOPS</text>
+<text x='180.20000000000002' y='313.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>INT8</text>
+<rect x='190.20000000000002' y='296' width='246.1' height='26' rx='3' fill='#7c3aed'/>
+<text x='444.3' y='313.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4.78 TFLOPS / TOPS</text>
+<text x='180.20000000000002' y='349.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>INT8 dot product (DP4A)</text>
+<rect x='190.20000000000002' y='332' width='497.3' height='26' rx='3' fill='#7c3aed'/>
+<text x='695.5' y='349.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>9.66 TFLOPS / TOPS</text>
+</svg>

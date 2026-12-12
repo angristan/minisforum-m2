@@ -1,0 +1,14 @@
+total 0
+drwxr-xr-x  2 root root 0 Dec 12 14:37 .
+drwxr-xr-x 67 root root 0 Dec 12 14:37 ..
+lrwxrwxrwx  1 root root 0 Dec 12 14:37 intel-rapl -> ../../devices/virtual/powercap/intel-rapl
+lrwxrwxrwx  1 root root 0 Dec 12 14:37 intel-rapl:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0
+lrwxrwxrwx  1 root root 0 Dec 12 14:37 intel-rapl:0:0 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0/intel-rapl:0:0
+lrwxrwxrwx  1 root root 0 Dec 12 14:37 intel-rapl:0:1 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0/intel-rapl:0:1
+lrwxrwxrwx  1 root root 0 Dec 12 14:37 intel-rapl:0:2 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:0/intel-rapl:0:2
+lrwxrwxrwx  1 root root 0 Dec 12 14:37 intel-rapl:1 -> ../../devices/virtual/powercap/intel-rapl/intel-rapl:1
+"/sys/class/powercap/intel-rapl:0 package-0 "
+"/sys/class/powercap/intel-rapl:0:0 core "
+"/sys/class/powercap/intel-rapl:0:1 uncore "
+"/sys/class/powercap/intel-rapl:0:2 dram "
+"/sys/class/powercap/intel-rapl:1 psys "

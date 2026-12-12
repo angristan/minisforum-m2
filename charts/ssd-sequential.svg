@@ -1,0 +1,21 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='346' viewBox='0 0 860 346'>
+<rect width='860' height='346' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>SSD sequential throughput (1 MiB blocks, queue depth 32)</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>fio 3.42, io_uring, O_DIRECT, 30 s per test, inside the SLC cache</text>
+<text x='291.2' y='97.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Sequential read, LUKS, default</text>
+<rect x='301.2' y='80' width='452.7' height='26' rx='3' fill='#2563eb'/>
+<text x='761.9' y='97.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>6,076 MB/s</text>
+<text x='291.2' y='133.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Sequential read, LUKS, no work queues</text>
+<rect x='301.2' y='116' width='254.9' height='26' rx='3' fill='#dc2626'/>
+<text x='564.1' y='133.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>3,421 MB/s</text>
+<text x='291.2' y='169.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Sequential read, Raw device</text>
+<rect x='301.2' y='152' width='453.8' height='26' rx='3' fill='#16a34a'/>
+<text x='763.0' y='169.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>6,091 MB/s</text>
+<text x='291.2' y='215.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Sequential write, LUKS, default</text>
+<rect x='301.2' y='198' width='357.7' height='26' rx='3' fill='#2563eb'/>
+<text x='666.9' y='215.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4,802 MB/s</text>
+<text x='291.2' y='251.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Sequential write, LUKS, no work queues</text>
+<rect x='301.2' y='234' width='315.2' height='26' rx='3' fill='#dc2626'/>
+<text x='624.4' y='251.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4,231 MB/s</text>
+<text x='20' y='330' font-size='11.5' fill='#666' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Raw device: read-only, over the blocks that held the test file. Writes go through LUKS only.</text>
+</svg>

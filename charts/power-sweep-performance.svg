@@ -1,0 +1,54 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='480' viewBox='0 0 860 480'>
+<rect width='860' height='480' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Sustained all-core throughput vs package power limit</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>stress-ng matrixprod on all 16 cores, 60 s warm-up then 60 s measured, PL1 = PL2 = limit</text>
+<line x1='80' y1='388.0' x2='780' y2='388.0' stroke='#e5e7eb'/>
+<text x='72' y='392.0' font-size='12' text-anchor='end' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0</text>
+<line x1='80' y1='326.4' x2='780' y2='326.4' stroke='#e5e7eb'/>
+<text x='72' y='330.4' font-size='12' text-anchor='end' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>25</text>
+<line x1='80' y1='264.8' x2='780' y2='264.8' stroke='#e5e7eb'/>
+<text x='72' y='268.8' font-size='12' text-anchor='end' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>50</text>
+<line x1='80' y1='203.2' x2='780' y2='203.2' stroke='#e5e7eb'/>
+<text x='72' y='207.2' font-size='12' text-anchor='end' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>75</text>
+<line x1='80' y1='141.6' x2='780' y2='141.6' stroke='#e5e7eb'/>
+<text x='72' y='145.6' font-size='12' text-anchor='end' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>100</text>
+<line x1='80' y1='80.0' x2='780' y2='80.0' stroke='#e5e7eb'/>
+<text x='72' y='84.0' font-size='12' text-anchor='end' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>125</text>
+<text x='80.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>15</text>
+<text x='196.7' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>20</text>
+<text x='313.3' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>25</text>
+<text x='430.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>30</text>
+<text x='546.7' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>35</text>
+<text x='663.3' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>40</text>
+<text x='780.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>45</text>
+<line x1='80' y1='388' x2='780' y2='388' stroke='#9ca3af'/>
+<text x='430.0' y='430' font-size='13' text-anchor='middle' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Package power limit (W)</text>
+<text transform='translate(22 234.0) rotate(-90)' font-size='13' text-anchor='middle' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>% of 45 W throughput</text>
+<polyline points='80.0,250.5 196.7,225.4 313.3,205.8 430.0,188.2 546.7,170.3 663.3,154.7 780.0,141.6' fill='none' stroke='#2563eb' stroke-width='2.2' />
+<circle cx='80.0' cy='250.5' r='3.2' fill='#2563eb'/>
+<circle cx='196.7' cy='225.4' r='3.2' fill='#2563eb'/>
+<circle cx='313.3' cy='205.8' r='3.2' fill='#2563eb'/>
+<circle cx='430.0' cy='188.2' r='3.2' fill='#2563eb'/>
+<circle cx='546.7' cy='170.3' r='3.2' fill='#2563eb'/>
+<circle cx='663.3' cy='154.7' r='3.2' fill='#2563eb'/>
+<circle cx='780.0' cy='141.6' r='3.2' fill='#2563eb'/>
+<text x='788' y='392.0' font-size='12' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0.8</text>
+<text x='788' y='330.4' font-size='12' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1</text>
+<text x='788' y='268.8' font-size='12' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1.2</text>
+<text x='788' y='207.2' font-size='12' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1.4</text>
+<text x='788' y='145.6' font-size='12' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1.6</text>
+<text x='788' y='84.0' font-size='12' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1.8</text>
+<text transform='translate(842 234.0) rotate(90)' font-size='13' text-anchor='middle' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>× work per watt</text>
+<polyline points='80.0,118.6 196.7,177.0 313.3,224.4 430.0,259.9 546.7,284.5 663.3,306.3 780.0,326.4' fill='none' stroke='#dc2626' stroke-width='2.2' stroke-dasharray='6 4'/>
+<circle cx='80.0' cy='118.6' r='3.2' fill='#dc2626'/>
+<circle cx='196.7' cy='177.0' r='3.2' fill='#dc2626'/>
+<circle cx='313.3' cy='224.4' r='3.2' fill='#dc2626'/>
+<circle cx='430.0' cy='259.9' r='3.2' fill='#dc2626'/>
+<circle cx='546.7' cy='284.5' r='3.2' fill='#dc2626'/>
+<circle cx='663.3' cy='306.3' r='3.2' fill='#dc2626'/>
+<circle cx='780.0' cy='326.4' r='3.2' fill='#dc2626'/>
+<rect x='90' y='451' width='14' height='4' fill='#2563eb'/>
+<text x='110' y='456' font-size='12' fill='#333' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Throughput (% of 45 W)</text>
+<rect x='278.4' y='451' width='14' height='4' fill='#dc2626'/>
+<text x='298.4' y='456' font-size='12' fill='#333' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Work per watt (relative to 45 W) (right axis)</text>
+</svg>

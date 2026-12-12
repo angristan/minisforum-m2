@@ -1,0 +1,49 @@
+[    0.000000] x86/CPU: Model not found in latest microcode list
+[    0.210248] GHES: APEI firmware first mode is enabled by APEI bit.
+[    0.395354] Relocating firmware framebuffer to offset 0x0000000000800000[d] within [mem 0x8000000000-0x800fffffff flags 0x14220c]
+[    0.401871] microcode: Current revision: 0x0000011d
+[    0.401873] microcode: Updated early from: 0x00000119
+[   28.883717] systemd[1]: Clear Stale Hibernate Storage Info skipped, unmet condition check ConditionPathExists=/sys/firmware/efi/efivars/HibernateLocation-8cf2644b-4b0b-428f-9387-6d876050dc67
+[   29.249303] intel_vpu 0000:00:0b.0: enabling device (0000 -> 0002)
+[   29.261104] intel_vpu 0000:00:0b.0: [drm] Firmware: intel/vpu/vpu_50xx_v1.bin, version: Oct 28 2026*NPU50xx**743046b1a1bd1fb278261547c4b4458172fc3bd0
+[   29.261111] intel_vpu 0000:00:0b.0: [drm] Scheduler mode: HW
+[   29.480942] Bluetooth: hci0: Firmware timestamp 2026.44 buildtype 1 build 131287
+[   29.480946] Bluetooth: hci0: Firmware SHA1: 0x2cb3db13
+[   29.487355] Bluetooth: hci0: Found device firmware: intel/ibt-0291-0291.sfi
+[   29.487379] Bluetooth: hci0: Firmware Version: 215-44.26
+[   29.487381] Bluetooth: hci0: Firmware already loaded
+[   29.580879] [drm] Initialized intel_vpu 1.0.0 for 0000:00:0b.0 on minor 0
+[   29.961267] iwlwifi 0000:2e:00.0: loaded firmware version 107.1b444747.0 gl-c0-fm-c0-c107.ucode op_mode iwlmld
+[   30.031062] xe 0000:00:02.0: vgaarb: deactivate vga console
+[   30.031371] xe 0000:00:02.0: [drm] Running in SR-IOV PF mode
+[   30.031483] xe 0000:00:02.0: [drm] Found pantherlake (device ID b0a0) integrated display version 30.00 stepping B0
+[   30.035084] xe 0000:00:02.0: vgaarb: VGA decodes changed: olddecodes=io+mem,decodes=io:owns=io+mem
+[   30.045368] xe 0000:00:02.0: [drm] Finished loading DMC firmware i915/xe3lpd_dmc.bin (v2.36)
+[   30.075216] xe 0000:00:02.0: [drm] Tile0: GT0: Using GuC firmware from xe/ptl_guc_70.bin version 70.83.0
+[   30.368574] xe 0000:00:02.0: [drm] Tile0: GT0: ccs1 fused off
+[   30.368580] xe 0000:00:02.0: [drm] Tile0: GT0: ccs2 fused off
+[   30.368582] xe 0000:00:02.0: [drm] Tile0: GT0: ccs3 fused off
+[   30.392318] xe 0000:00:02.0: [drm] Tile0: GT1: Using GuC firmware from xe/ptl_guc_70.bin version 70.83.0
+[   30.400304] xe 0000:00:02.0: [drm] Tile0: GT1: Using HuC firmware from xe/ptl_huc.bin version 10.3.3
+[   30.406472] xe 0000:00:02.0: [drm] Tile0: GT1: Using GSC firmware from xe/ptl_gsc_1.bin version 105.0.2.1397
+[   30.407219] mei_gsc_proxy 0000:00:16.0-0f73db04-97ab-4125-b893-e904ad0d5464: bound 0000:00:02.0 (ops xe_gsc_proxy_component_ops [xe])
+[   30.430414] xe 0000:00:02.0: [drm] Tile0: GT1: vcs1 fused off
+[   30.430426] xe 0000:00:02.0: [drm] Tile0: GT1: vcs2 fused off
+[   30.430429] xe 0000:00:02.0: [drm] Tile0: GT1: vcs3 fused off
+[   30.430431] xe 0000:00:02.0: [drm] Tile0: GT1: vcs4 fused off
+[   30.430433] xe 0000:00:02.0: [drm] Tile0: GT1: vcs5 fused off
+[   30.430435] xe 0000:00:02.0: [drm] Tile0: GT1: vcs6 fused off
+[   30.430437] xe 0000:00:02.0: [drm] Tile0: GT1: vcs7 fused off
+[   30.430440] xe 0000:00:02.0: [drm] Tile0: GT1: vecs1 fused off
+[   30.430442] xe 0000:00:02.0: [drm] Tile0: GT1: vecs2 fused off
+[   30.430444] xe 0000:00:02.0: [drm] Tile0: GT1: vecs3 fused off
+[   30.513332] xe 0000:00:02.0: [drm] Registered 4 planes with drm panic
+[   30.528254] xe 0000:00:02.0: [drm] Cannot find any crtc or sizes
+[   30.624520] sof-audio-pci-intel-ptl 0000:00:1f.3: Firmware paths/files for ipc type 1:
+[   30.624526] sof-audio-pci-intel-ptl 0000:00:1f.3:  Firmware file:     intel/sof-ipc4/ptl/sof-ptl.ri
+[   30.624529] sof-audio-pci-intel-ptl 0000:00:1f.3:  Firmware lib path: intel/sof-ipc4-lib/ptl
+[   30.626497] xe 0000:00:02.0: [drm] Tile0: GT1: found GSC cv105.1.0
+[   30.627397] sof-audio-pci-intel-ptl 0000:00:1f.3: Loaded firmware library: ADSPFW, version: 2.14.1.1
+[   30.781920] sof-audio-pci-intel-ptl 0000:00:1f.3: Loaded firmware library: ADSPFW, version: 2.14.1.1
+[   30.866584] sof-audio-pci-intel-ptl 0000:00:1f.3: Booted firmware version: 2.14.1.1
+[   40.699189] xe 0000:00:02.0: [drm] Cannot find any crtc or sizes

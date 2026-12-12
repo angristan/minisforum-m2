@@ -1,0 +1,20 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='290' viewBox='0 0 860 290'>
+<rect width='860' height='290' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Integrated GPU memory bandwidth</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>clpeak, OpenCL; the GPU shares the single DDR5-5600 channel (44.8 GB/s peak) with the CPU</text>
+<text x='187.60000000000002' y='97.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Global memory (DRAM)</text>
+<rect x='197.60000000000002' y='80' width='23.1' height='26' rx='3' fill='#7c3aed'/>
+<text x='228.7' y='97.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>42.2 GB/s</text>
+<text x='187.60000000000002' y='133.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Image memory</text>
+<rect x='197.60000000000002' y='116' width='22.7' height='26' rx='3' fill='#7c3aed'/>
+<text x='228.3' y='133.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>41.6 GB/s</text>
+<text x='187.60000000000002' y='169.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Local memory (shared L1)</text>
+<rect x='197.60000000000002' y='152' width='557.4' height='26' rx='3' fill='#7c3aed'/>
+<text x='763.0' y='169.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1,020 GB/s</text>
+<text x='187.60000000000002' y='205.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Host to device, pinned</text>
+<rect x='197.60000000000002' y='188' width='9.5' height='26' rx='3' fill='#7c3aed'/>
+<text x='215.1' y='205.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>17.4 GB/s</text>
+<text x='187.60000000000002' y='241.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Device to host, pinned</text>
+<rect x='197.60000000000002' y='224' width='9.4' height='26' rx='3' fill='#7c3aed'/>
+<text x='215.0' y='241.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>17.2 GB/s</text>
+</svg>

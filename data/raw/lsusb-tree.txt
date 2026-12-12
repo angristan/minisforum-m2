@@ -1,0 +1,12 @@
+/:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/1p, 480M
+    ID 1d6b:0002 Linux Foundation 2.0 root hub
+/:  Bus 002.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/4p, 20000M/x2
+    ID 1d6b:0003 Linux Foundation 3.0 root hub
+/:  Bus 003.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/10p, 480M
+    ID 1d6b:0002 Linux Foundation 2.0 root hub
+    |__ Port 008: Dev 003, If 0, Class=Wireless, Driver=btusb, 12M
+        ID 8087:0036 Intel Corp. BE200 Bluetooth
+    |__ Port 008: Dev 003, If 1, Class=Wireless, Driver=btusb, 12M
+        ID 8087:0036 Intel Corp. BE200 Bluetooth
+/:  Bus 004.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/2p, 20000M/x2
+    ID 1d6b:0003 Linux Foundation 3.0 root hub

@@ -1,0 +1,1 @@
+partition_start=1074790400 luks_payload_offset=16777216 extent_block=154697728 extent_blocks=491520 raw_offset=634733461504 size=1920M

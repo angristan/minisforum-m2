@@ -1,0 +1,29 @@
+
+7-Zip (z) 26.04 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-10-05
+ 64-bit locale=en_US.UTF-8 Threads:16 OPEN_MAX:4096, ASM
+
+ mt8
+Compiler:  ver:16.2.0 GCC 16.2.0 : SSE2
+Linux : 7.3.8 : #1-NixOS SMP PREEMPT_DYNAMIC @1796516357 : x86_64
+PageSize:4KB HPS:2MB THPS:2MB THP:madvise hwcap:2 hwcap2:2
+Intel(R) Core(TM) Ultra 7 356H
+(C06C2)  (LP)
+
+1T CPU Freq (MHz):  3091  3288  3288  3288  3289  3288  3288
+4T CPU Freq (MHz): 401% 3284   399% 3282  
+8T CPU Freq (MHz): 798% 3282   798% 3286  
+
+RAM size:   31634 MB (LP),  # CPU hardware threads:   8 / 16 : 0FF0
+RAM usage:   1779 MB (LP),  # Benchmark threads:      8
+
+                       Compressing  |                  Decompressing
+Dict     Speed Usage    R/U Rating  |      Speed Usage    R/U Rating
+         KiB/s     %   MIPS   MIPS  |      KiB/s     %   MIPS   MIPS
+
+22:      55474   749   7205  53965  |     579299   792   6234  49398
+23:      50545   741   6952  51500  |     569335   795   6196  49249
+24:      48137   740   6990  51758  |     548918   795   6062  48162
+25:      46457   730   7261  53043  |     529883   797   5914  47148
+----------------------------------  | ------------------------------
+Avr:     50153   740   7102  52567  |     556859   795   6101  48489
+Tot:             767   6602  50528

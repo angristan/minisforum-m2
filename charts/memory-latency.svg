@@ -1,0 +1,69 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='480' viewBox='0 0 860 480'>
+<rect width='860' height='480' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Memory latency by working-set size</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>tinymembench single random read; L2 is 3 MiB per P-core, L3 is 18 MiB</text>
+<line x1='80' y1='388.0' x2='830' y2='388.0' stroke='#e5e7eb'/>
+<text x='72' y='392.0' font-size='12' text-anchor='end' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0</text>
+<line x1='80' y1='285.3' x2='830' y2='285.3' stroke='#e5e7eb'/>
+<text x='72' y='289.3' font-size='12' text-anchor='end' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>50</text>
+<line x1='80' y1='182.7' x2='830' y2='182.7' stroke='#e5e7eb'/>
+<text x='72' y='186.7' font-size='12' text-anchor='end' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>100</text>
+<line x1='80' y1='80.0' x2='830' y2='80.0' stroke='#e5e7eb'/>
+<text x='72' y='84.0' font-size='12' text-anchor='end' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>150</text>
+<text x='80.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>64 KiB</text>
+<text x='155.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>128 KiB</text>
+<text x='230.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>256 KiB</text>
+<text x='305.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>512 KiB</text>
+<text x='380.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1 MiB</text>
+<text x='455.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2 MiB</text>
+<text x='530.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>4 MiB</text>
+<text x='605.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>8 MiB</text>
+<text x='680.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>16 MiB</text>
+<text x='755.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>32 MiB</text>
+<text x='830.0' y='408' font-size='12' text-anchor='middle' fill='#444' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>64 MiB</text>
+<line x1='80' y1='388' x2='830' y2='388' stroke='#9ca3af'/>
+<text x='455.0' y='430' font-size='13' text-anchor='middle' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Working-set size</text>
+<text transform='translate(22 234.0) rotate(-90)' font-size='13' text-anchor='middle' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Extra latency over an L1 hit (ns)</text>
+<polyline points='80.0,387.2 155.0,386.2 230.0,384.7 305.0,383.1 380.0,380.6 455.0,379.2 530.0,373.2 605.0,366.4 680.0,354.5 755.0,269.9 830.0,160.3' fill='none' stroke='#2563eb' stroke-width='2.2' />
+<circle cx='80.0' cy='387.2' r='3.2' fill='#2563eb'/>
+<circle cx='155.0' cy='386.2' r='3.2' fill='#2563eb'/>
+<circle cx='230.0' cy='384.7' r='3.2' fill='#2563eb'/>
+<circle cx='305.0' cy='383.1' r='3.2' fill='#2563eb'/>
+<circle cx='380.0' cy='380.6' r='3.2' fill='#2563eb'/>
+<circle cx='455.0' cy='379.2' r='3.2' fill='#2563eb'/>
+<circle cx='530.0' cy='373.2' r='3.2' fill='#2563eb'/>
+<circle cx='605.0' cy='366.4' r='3.2' fill='#2563eb'/>
+<circle cx='680.0' cy='354.5' r='3.2' fill='#2563eb'/>
+<circle cx='755.0' cy='269.9' r='3.2' fill='#2563eb'/>
+<circle cx='830.0' cy='160.3' r='3.2' fill='#2563eb'/>
+<polyline points='80.0,387.2 155.0,386.2 230.0,384.7 305.0,383.1 380.0,382.3 455.0,381.8 530.0,376.7 605.0,369.5 680.0,360.9 755.0,281.4 830.0,175.5' fill='none' stroke='#dc2626' stroke-width='2.2' />
+<circle cx='80.0' cy='387.2' r='3.2' fill='#dc2626'/>
+<circle cx='155.0' cy='386.2' r='3.2' fill='#dc2626'/>
+<circle cx='230.0' cy='384.7' r='3.2' fill='#dc2626'/>
+<circle cx='305.0' cy='383.1' r='3.2' fill='#dc2626'/>
+<circle cx='380.0' cy='382.3' r='3.2' fill='#dc2626'/>
+<circle cx='455.0' cy='381.8' r='3.2' fill='#dc2626'/>
+<circle cx='530.0' cy='376.7' r='3.2' fill='#dc2626'/>
+<circle cx='605.0' cy='369.5' r='3.2' fill='#dc2626'/>
+<circle cx='680.0' cy='360.9' r='3.2' fill='#dc2626'/>
+<circle cx='755.0' cy='281.4' r='3.2' fill='#dc2626'/>
+<circle cx='830.0' cy='175.5' r='3.2' fill='#dc2626'/>
+<polyline points='80.0,382.9 155.0,380.2 230.0,377.5 305.0,374.7 380.0,373.0 455.0,372.6 530.0,369.7 605.0,357.6 680.0,344.1 755.0,246.1 830.0,137.9' fill='none' stroke='#16a34a' stroke-width='2.2' />
+<circle cx='80.0' cy='382.9' r='3.2' fill='#16a34a'/>
+<circle cx='155.0' cy='380.2' r='3.2' fill='#16a34a'/>
+<circle cx='230.0' cy='377.5' r='3.2' fill='#16a34a'/>
+<circle cx='305.0' cy='374.7' r='3.2' fill='#16a34a'/>
+<circle cx='380.0' cy='373.0' r='3.2' fill='#16a34a'/>
+<circle cx='455.0' cy='372.6' r='3.2' fill='#16a34a'/>
+<circle cx='530.0' cy='369.7' r='3.2' fill='#16a34a'/>
+<circle cx='605.0' cy='357.6' r='3.2' fill='#16a34a'/>
+<circle cx='680.0' cy='344.1' r='3.2' fill='#16a34a'/>
+<circle cx='755.0' cy='246.1' r='3.2' fill='#16a34a'/>
+<circle cx='830.0' cy='137.9' r='3.2' fill='#16a34a'/>
+<rect x='90' y='451' width='14' height='4' fill='#2563eb'/>
+<text x='110' y='456' font-size='12' fill='#333' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>P-core, 4 KiB pages</text>
+<rect x='256.8' y='451' width='14' height='4' fill='#dc2626'/>
+<text x='276.8' y='456' font-size='12' fill='#333' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>P-core, huge pages</text>
+<rect x='416.4' y='451' width='14' height='4' fill='#16a34a'/>
+<text x='436.4' y='456' font-size='12' fill='#333' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>E-core, 4 KiB pages</text>
+</svg>

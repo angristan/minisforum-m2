@@ -1,0 +1,20 @@
+graphics_verx100 3001
+media_verx100 3000
+stepping G:A0 M:B0 B:**
+is_dgfx no
+platform 12
+subplatform 0
+devid 0xb0a0
+revid 0
+tile_count 1
+vm_max_level 4
+has_flat_ccs yes
+has_usm yes
+skip_guc_pc no
+multi_lrc_engine_classes vcs vecs
+gt0 force wake 0
+gt0 engines rcs0 bcs0 bcs8 ccs0
+gt0 multi_queue_engine_classes none
+gt1 force wake 0
+gt1 engines vcs0 vecs0 gsccs0
+gt1 multi_queue_engine_classes none

@@ -1,0 +1,15 @@
+/sys/devices/system/cpu/cpu0/cpuidle/state0/name:POLL
+/sys/devices/system/cpu/cpu0/cpuidle/state1/name:C1
+/sys/devices/system/cpu/cpu0/cpuidle/state2/name:C1E
+/sys/devices/system/cpu/cpu0/cpuidle/state3/name:C6S
+/sys/devices/system/cpu/cpu0/cpuidle/state4/name:C10
+/sys/devices/system/cpu/cpu0/cpuidle/state0/latency:0
+/sys/devices/system/cpu/cpu0/cpuidle/state1/latency:1
+/sys/devices/system/cpu/cpu0/cpuidle/state2/latency:10
+/sys/devices/system/cpu/cpu0/cpuidle/state3/latency:300
+/sys/devices/system/cpu/cpu0/cpuidle/state4/latency:370
+/sys/devices/system/cpu/cpu0/cpuidle/state0/residency:0
+/sys/devices/system/cpu/cpu0/cpuidle/state1/residency:1
+/sys/devices/system/cpu/cpu0/cpuidle/state2/residency:10
+/sys/devices/system/cpu/cpu0/cpuidle/state3/residency:300
+/sys/devices/system/cpu/cpu0/cpuidle/state4/residency:2500

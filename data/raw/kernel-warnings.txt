@@ -1,0 +1,49 @@
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.TFN1 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.TFN1 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN2 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.TFN1 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN3 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.TFN1 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN4 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.TFN1 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN5 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.TFN1 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.TFN1 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN2 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.TFN1 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN3 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.TFN1 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN4 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.TFN1 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN5 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN2 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.CHRG (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN4 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.CHRG (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN3 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.CHRG (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN3 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.CHRG (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN3 (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.CHRG (20260408/dspkginit-438)
+ACPI Error: AE_NOT_FOUND, While resolving a named reference package element - \_SB_.IETM.SEN3 (20260408/dspkginit-438)
+hpet_acpi_probe: no address or irqs in _CRS
+ENERGY_PERF_BIAS: Set to 'normal', was 'performance'
+thunderbolt 0000:00:0d.3: 0:6 <-> 1:13 (DP): not active, tearing down
+intel-hid INTC10CC:00: failed to enable HID power button
+caller igen6_probe+0x9e/0xc19 [igen6_edac] mapping multiple BARs
+caller igen6_probe+0x9e/0xc19 [igen6_edac] mapping multiple BARs
+caller igen6_probe+0x15e/0xc19 [igen6_edac] mapping multiple BARs
+caller igen6_probe+0x27a/0xc19 [igen6_edac] mapping multiple BARs
+issei_heci 0000:00:18.0: can't derive routing for PCI INT A
+issei_heci 0000:00:18.0: PCI INT A: not connected
+spi-nor spi0.0: supply vcc not found, using dummy regulator
+skl_hda_dsp_generic skl_hda_dsp_generic: ASoC: Parent card not yet available, widget card binding deferred
+skl_hda_dsp_generic skl_hda_dsp_generic: hda_dsp_hdmi_build_controls: no PCM in topology for HDMI converter 3
+nvme 0000:01:00.0: PCIe Bus Error: severity=Correctable
+nvme 0000:01:00.0:   device [[IPv6 REDACTED]] error status/mask=00000001/0000c000
+nvme 0000:01:00.0:   [ 0] RxErr             | Receiver    | Physical Layer   
+nvme 0000:01:00.0: PCIe Bus Error: severity=Correctable
+nvme 0000:01:00.0:   device [[IPv6 REDACTED]] error status/mask=00000001/0000c000
+nvme 0000:01:00.0:   [ 0] RxErr             | Receiver    | Physical Layer   
+warning: `lshw' uses wireless extensions which will stop working for Wi-Fi 7 hardware; use nl80211

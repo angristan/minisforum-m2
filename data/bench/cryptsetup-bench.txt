@@ -1,0 +1,17 @@
+# Tests are approximate using memory only (no storage IO).
+PBKDF2-sha1      4519724 iterations per second for 256-bit key
+PBKDF2-sha256    8639143 iterations per second for 256-bit key
+PBKDF2-sha512    3404467 iterations per second for 256-bit key
+PBKDF2-ripemd160 1258794 iterations per second for 256-bit key
+PBKDF2-whirlpool 1014096 iterations per second for 256-bit key
+argon2i       7 iterations, 1048576 memory, 4 parallel threads (CPUs) for 256-bit key (requested 2000 ms time)
+argon2id      7 iterations, 1048576 memory, 4 parallel threads (CPUs) for 256-bit key (requested 2000 ms time)
+#     Algorithm |       Key |      Encryption |      Decryption
+        aes-cbc        128b      1605.8 MiB/s      6656.7 MiB/s
+        aes-cbc        256b      1257.8 MiB/s      5541.2 MiB/s
+        aes-xts        256b      9300.5 MiB/s      9305.6 MiB/s
+    serpent-xts        256b       853.0 MiB/s       892.9 MiB/s
+    twofish-xts        256b       481.0 MiB/s       477.1 MiB/s
+        aes-xts        512b      7952.1 MiB/s      7951.4 MiB/s
+    serpent-xts        512b       854.1 MiB/s       891.3 MiB/s
+    twofish-xts        512b       483.3 MiB/s       482.0 MiB/s

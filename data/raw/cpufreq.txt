@@ -1,0 +1,6 @@
+     16 intel_pstate
+cpu0 400000 4700000 1900000 balance_performance powersave
+cpu4 400000 3700000 1600000 balance_performance powersave
+cpu12 400000 3300000 1500000 balance_performance powersave
+cpu15 400000 3300000 1500000 balance_performance powersave
+default performance balance_performance balance_power power 

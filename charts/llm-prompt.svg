@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='290' viewBox='0 0 860 290'>
+<rect width='860' height='290' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>LLM prompt processing (512 tokens)</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>llama.cpp llama-bench (b1b770d, Vulkan build), Q4_K_M GGUF, default power limits</text>
+<text x='246.8' y='97.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Llama 3B Q4_K_M, CPU, 16 threads</text>
+<rect x='256.8' y='80' width='80.7' height='26' rx='3' fill='#2563eb'/>
+<text x='345.5' y='97.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>164 tok/s</text>
+<text x='246.8' y='133.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Llama 3B Q4_K_M, GPU, Vulkan</text>
+<rect x='256.8' y='116' width='490.7' height='26' rx='3' fill='#7c3aed'/>
+<text x='755.5' y='133.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>998 tok/s</text>
+<text x='246.8' y='179.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Llama 8B Q4_K_M, CPU, 16 threads</text>
+<rect x='256.8' y='162' width='33.9' height='26' rx='3' fill='#2563eb'/>
+<text x='298.7' y='179.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>69.0 tok/s</text>
+<text x='246.8' y='215.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Llama 8B Q4_K_M, GPU, Vulkan</text>
+<rect x='256.8' y='198' width='214.3' height='26' rx='3' fill='#7c3aed'/>
+<text x='479.1' y='215.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>436 tok/s</text>
+</svg>

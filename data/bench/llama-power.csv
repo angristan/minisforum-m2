@@ -1,0 +1,5 @@
+model,mode,test,pkg_w,tok_s
+Llama-3.1-8B-Q4_K_M,cpu,pp,53.8,68.962767
+Llama-3.1-8B-Q4_K_M,cpu,tg,28.4,8.033068
+Llama-3.1-8B-Q4_K_M,gpu,pp,21.0,437.906337
+Llama-3.1-8B-Q4_K_M,gpu,tg,15.5,8.754519

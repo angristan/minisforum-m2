@@ -1,0 +1,9 @@
+phy#0
+	Interface wlp46s0f0
+		ifindex 6
+		wdev 0x1
+		addr xx:xx:xx:xx:xx:xx
+		type managed
+		multicast TXQ:
+			qsz-byt	qsz-pkt	flows	drops	marks	overlmt	hashcol	tx-bytes	tx-packets
+			0	0	0	0	0	0	0	0		0

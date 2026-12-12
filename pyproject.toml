@@ -1,0 +1,10 @@
+[project]
+name = "minisforum-m2"
+version = "0.1.0"
+description = "Charts for the Minisforum M2 notes"
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.uv]
+package = false
+python-preference = "only-managed"

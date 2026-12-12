@@ -1,0 +1,11 @@
+rp0_freq 2450
+rpe_freq 550
+rpn_freq 100
+min_freq 550
+max_freq 2450
+act_freq 0
+cur_freq 2450
+gt0-rc
+gt1-mc
+gt0
+gt1

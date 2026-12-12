@@ -1,0 +1,103 @@
+stress-ng: debug: [115018] invoked with '/nix/store/p6vmykc7d1klwb2zhybydq843i1mcwkz-stress-ng-0.22.02/bin/stress-ng --stream 16 --stream-l3-size 64M --timeout 20 --metrics -v' by user 1000 'user'
+stress-ng: debug: [115018] stress-ng 0.22.02
+stress-ng: debug: [115018] system: Linux host 7.3.8 #1-NixOS SMP PREEMPT_DYNAMIC @1796516357 x86_64, gcc 16.2.0, glibc 2.44, little endian
+stress-ng: debug: [115018] RAM total: 30.9G, RAM free: 24.7G, swap free: 15.4G
+stress-ng: debug: [115018] temporary file path: '/home/user/m2-data/bench', filesystem type: ext4 (230688669 blocks available, /dev/dm-0)
+stress-ng: debug: [115018] CPUs have 6 idle states: C0, C1, C1E, C6S, C10, POLL
+stress-ng: debug: [115018] 16 processors online, 16 processors configured
+stress-ng: info:  [115018] setting to a 20 secs run per stressor
+stress-ng: debug: [115018] CPU data cache: L1: 32K, L2: 4096K, L3: 18432K
+stress-ng: debug: [115018] shared cache allocate: shared cache buffer size: 18432K
+stress-ng: info:  [115018] dispatching hogs: 16 stream
+stress-ng: info:  [115018] note: 16 cpus have scaling governors set to powersave and this may impact performance; setting /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor to 'performance' may improve performance
+stress-ng: debug: [115018] global: 3 settings:
+stress-ng: debug: [115018]  metrics              true 
+stress-ng: debug: [115018]  timeout              20
+stress-ng: debug: [115018]  verbose              true 
+stress-ng: debug: [115018] starting stressor
+stress-ng: debug: [115019] stream: [115019] started (instance 0 on CPU 11)
+stress-ng: debug: [115020] stream: [115020] started (instance 1 on CPU 4)
+stress-ng: debug: [115021] stream: [115021] started (instance 2 on CPU 11)
+stress-ng: debug: [115022] stream: [115022] started (instance 3 on CPU 5)
+stress-ng: debug: [115024] stream: [115024] started (instance 5 on CPU 6)
+stress-ng: debug: [115023] stream: [115023] started (instance 4 on CPU 11)
+stress-ng: debug: [115025] stream: [115025] started (instance 6 on CPU 8)
+stress-ng: debug: [115026] stream: [115026] started (instance 7 on CPU 4)
+stress-ng: debug: [115027] stream: [115027] started (instance 8 on CPU 11)
+stress-ng: debug: [115028] stream: [115028] started (instance 9 on CPU 11)
+stress-ng: debug: [115029] stream: [115029] started (instance 10 on CPU 11)
+stress-ng: debug: [115030] stream: [115030] started (instance 11 on CPU 11)
+stress-ng: debug: [115031] stream: [115031] started (instance 12 on CPU 11)
+stress-ng: debug: [115032] stream: [115032] started (instance 13 on CPU 11)
+stress-ng: debug: [115018] 16 stressors started
+stress-ng: debug: [115033] stream: [115033] started (instance 14 on CPU 5)
+stress-ng: debug: [115034] stream: [115034] started (instance 15 on CPU 11)
+stress-ng: debug: [115019] stream: 1 setting:
+stress-ng: debug: [115019]  stream-l3-size       64.0M 
+stress-ng: info:  [115019] stream: using cache size of 65536K
+stress-ng: info:  [115019] stream: stressor loosely based on a variant of the STREAM benchmark code
+stress-ng: info:  [115019] stream: do NOT submit any of these results to the STREAM benchmark results
+stress-ng: info:  [115019] stream: using 3 cache sized buffers for stream operations, total 12288K per stream instance
+stress-ng: info:  [115027] stream: memory rate: 1510.57 MB read/sec, 1007.05 MB write/sec, 132.00 double precision Mflop/sec (instance 8)
+stress-ng: info:  [115030] stream: memory rate: 2540.22 MB read/sec, 1693.48 MB write/sec, 221.97 double precision Mflop/sec (instance 11)
+stress-ng: info:  [115020] stream: memory rate: 959.90 MB read/sec, 639.93 MB write/sec, 83.88 double precision Mflop/sec (instance 1)
+stress-ng: info:  [115028] stream: memory rate: 1519.76 MB read/sec, 1013.17 MB write/sec, 132.80 double precision Mflop/sec (instance 9)
+stress-ng: info:  [115025] stream: memory rate: 956.19 MB read/sec, 637.46 MB write/sec, 83.55 double precision Mflop/sec (instance 6)
+stress-ng: info:  [115021] stream: memory rate: 1515.84 MB read/sec, 1010.56 MB write/sec, 132.46 double precision Mflop/sec (instance 2)
+stress-ng: info:  [115019] stream: memory rate: 1513.51 MB read/sec, 1009.01 MB write/sec, 132.25 double precision Mflop/sec (instance 0)
+stress-ng: info:  [115033] stream: memory rate: 961.37 MB read/sec, 640.91 MB write/sec, 84.01 double precision Mflop/sec (instance 14)
+stress-ng: info:  [115023] stream: memory rate: 959.79 MB read/sec, 639.86 MB write/sec, 83.87 double precision Mflop/sec (instance 4)
+stress-ng: info:  [115032] stream: memory rate: 2603.85 MB read/sec, 1735.90 MB write/sec, 227.53 double precision Mflop/sec (instance 13)
+stress-ng: info:  [115029] stream: memory rate: 2532.30 MB read/sec, 1688.20 MB write/sec, 221.28 double precision Mflop/sec (instance 10)
+stress-ng: info:  [115031] stream: memory rate: 2497.92 MB read/sec, 1665.28 MB write/sec, 218.27 double precision Mflop/sec (instance 12)
+stress-ng: debug: [115027] stream: [115027] exited (instance 8 on CPU 7)
+stress-ng: info:  [115026] stream: memory rate: 962.22 MB read/sec, 641.48 MB write/sec, 84.08 double precision Mflop/sec (instance 7)
+stress-ng: info:  [115022] stream: memory rate: 960.77 MB read/sec, 640.51 MB write/sec, 83.95 double precision Mflop/sec (instance 3)
+stress-ng: info:  [115034] stream: memory rate: 961.12 MB read/sec, 640.74 MB write/sec, 83.98 double precision Mflop/sec (instance 15)
+stress-ng: info:  [115024] stream: memory rate: 958.50 MB read/sec, 639.00 MB write/sec, 83.75 double precision Mflop/sec (instance 5)
+stress-ng: debug: [115018] stream: [115027] terminated (success)
+stress-ng: debug: [115034] stream: [115034] exited (instance 15 on CPU 14)
+stress-ng: debug: [115018] stream: [115034] terminated (success)
+stress-ng: debug: [115024] stream: [115024] exited (instance 5 on CPU 15)
+stress-ng: debug: [115022] stream: [115022] exited (instance 3 on CPU 13)
+stress-ng: debug: [115018] stream: [115024] terminated (success)
+stress-ng: debug: [115018] stream: [115022] terminated (success)
+stress-ng: debug: [115030] stream: [115030] exited (instance 11 on CPU 2)
+stress-ng: debug: [115020] stream: [115020] exited (instance 1 on CPU 4)
+stress-ng: debug: [115025] stream: [115025] exited (instance 6 on CPU 1)
+stress-ng: debug: [115018] stream: [115030] terminated (success)
+stress-ng: debug: [115018] stream: [115020] terminated (success)
+stress-ng: debug: [115021] stream: [115021] exited (instance 2 on CPU 9)
+stress-ng: debug: [115028] stream: [115028] exited (instance 9 on CPU 0)
+stress-ng: debug: [115019] stream: [115019] exited (instance 0 on CPU 5)
+stress-ng: debug: [115018] stream: [115025] terminated (success)
+stress-ng: debug: [115031] stream: [115031] exited (instance 12 on CPU 10)
+stress-ng: debug: [115026] stream: [115026] exited (instance 7 on CPU 2)
+stress-ng: debug: [115032] stream: [115032] exited (instance 13 on CPU 6)
+stress-ng: debug: [115029] stream: [115029] exited (instance 10 on CPU 1)
+stress-ng: debug: [115018] stream: [115019] terminated (success)
+stress-ng: debug: [115018] stream: [115021] terminated (success)
+stress-ng: debug: [115023] stream: [115023] exited (instance 4 on CPU 11)
+stress-ng: debug: [115018] stream: [115028] terminated (success)
+stress-ng: debug: [115033] stream: [115033] exited (instance 14 on CPU 3)
+stress-ng: debug: [115018] stream: [115031] terminated (success)
+stress-ng: debug: [115018] stream: [115026] terminated (success)
+stress-ng: debug: [115018] stream: [115032] terminated (success)
+stress-ng: debug: [115018] stream: [115029] terminated (success)
+stress-ng: debug: [115018] stream: [115023] terminated (success)
+stress-ng: debug: [115018] stream: [115033] terminated (success)
+stress-ng: debug: [115018] metrics-check: all stressor metrics validated and sane
+stress-ng: metrc: [115018] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s CPU used per       RSS Max
+stress-ng: metrc: [115018]                           (secs)    (secs)    (secs)   (real time) (usr+sys time) instance (%)          (KB)
+stress-ng: metrc: [115018] stream            19745     20.06    313.97      0.36       984.12          62.82        97.92         15116
+stress-ng: metrc: [115018] miscellaneous metrics:
+stress-ng: metrc: [115018] stream              1275.22 MB per sec memory read rate (harmonic mean of 16 instances)
+stress-ng: metrc: [115018] stream               850.15 MB per sec memory write rate (harmonic mean of 16 instances)
+stress-ng: metrc: [115018] stream               111.43 Mflop per sec (double precision) compute rate (harmonic mean of 16 instances)
+stress-ng: metrc: [115018] stream              3072.00 pages mmapped (geometric mean of 16 instances)
+stress-ng: metrc: [115018] stream                 0.00 % pages swapped (geometric mean of 16 instances)
+stress-ng: info:  [115018] skipped: 0
+stress-ng: info:  [115018] passed: 16: stream (16)
+stress-ng: info:  [115018] failed: 0
+stress-ng: info:  [115018] metrics untrustworthy: 0
+stress-ng: info:  [115018] successful run completed in 20.07 secs

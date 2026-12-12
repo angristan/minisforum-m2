@@ -1,0 +1,105 @@
+GuC firmware: xe/ptl_guc_70.bin
+	status: RUNNING
+	wanted release version 70.54.0
+	found release version 70.83.0
+	found compatibility version 1.46.0
+	uCode: 368960 bytes
+	RSA: 384 bytes
+
+GuC status 0x800301ec:
+	Bootrom status = 0x76
+	uKernel status = 0x1
+	MIA Core status = 0x3
+	Log level = 1
+
+Scratch registers:
+	 0: 	0x0
+	 1: 	0xa5b3f7
+	 2: 	0x800
+	 3: 	0x14
+	 4: 	0x40
+	 5: 	0x16e0
+	 6: 	0xb0a00000
+	 7: 	0x0
+	 8: 	0x0
+	 9: 	0x0
+	10: 	0x0
+	11: 	0x0
+	12: 	0x0
+	13: 	0x0
+	14: 	0x0
+	15: 	0x0
+
+H2G CTB (all sizes in DW):
+	size: 1024
+	resv_space: 0
+	head: 1015
+	tail: 690
+	space: 324
+	broken: 0
+	head (memory): 690
+	tail (memory): 690
+	status (memory): 0x0
+G2H CTB (all sizes in DW):
+	size: 32768
+	resv_space: 16384
+	head: 1121
+	tail: 0
+	space: 16383
+	broken: 0
+	head (memory): 1121
+	tail (memory): 1121
+	status (memory): 0x0
+	g2h outstanding: 0
+
+GuC ID: 0
+	Name: bcs0
+	Class: 3
+	Logical mask: 0x2
+	Width: 1
+	Ref: 1
+	Timeout: 5000 (ms)
+	Timeslice: 1000 (us)
+	Preempt timeout: 640000 (us)
+	HW Context Desc: 0x01db5000
+	HW Ring address: 0x01db1000
+	HW Indirect Ring State: 0x00000000
+	LRC Head: (memory) 0
+	LRC Tail: (internal) 8, (memory) 0
+	Ring start: (memory) 0x01db1000
+	Start seqno: (memory) -128
+	Seqno: (memory) -128
+	Timestamp: 0x0000000000000000
+	Timestamp ms: 0
+	Queue Timestamp: 0x0000000000000000
+	Queue Timestamp ms: 0
+	Job Timestamp: 0x00000000
+	Schedule State: 0x0
+	Flags: 0x73
+GuC ID: 1
+	Name: bcs1
+	Class: 3
+	Logical mask: 0x2
+	Width: 1
+	Ref: 1
+	Timeout: 5000 (ms)
+	Timeslice: 1000 (us)
+	Preempt timeout: 640000 (us)
+	HW Context Desc: 0x036ce000
+	HW Ring address: 0x036ca000
+	HW Indirect Ring State: 0x00000000
+	LRC Head: (memory) 0
+	LRC Tail: (internal) 8, (memory) 0
+	Ring start: (memory) 0x036ca000
+	Start seqno: (memory) -128
+	Seqno: (memory) -128
+	Timestamp: 0x0000000000000000
+	Timestamp ms: 0
+	Queue Timestamp: 0x0000000000000000
+	Queue Timestamp ms: 0
+	Job Timestamp: 0x00000000
+	Schedule State: 0x0
+	Flags: 0x5
+HuC firmware: (null)
+	status: N/A
+	wanted release version 0.0.0

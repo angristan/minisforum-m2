@@ -1,0 +1,234 @@
+Module                  Size  Used by
+msr                    12288  0
+unix_diag              12288  0
+xt_connmark            12288  6
+xt_conntrack           12288  4
+xt_MASQUERADE          12288  2
+xt_tcpudp              12288  0
+xt_mark                12288  2
+nft_compat             28672  14
+x_tables               49152  6 xt_conntrack,nft_compat,xt_tcpudp,xt_connmark,xt_MASQUERADE,xt_mark
+nft_chain_nat          12288  2
+nf_nat                 65536  2 nft_chain_nat,xt_MASQUERADE
+udp_diag               12288  0
+tcp_diag               20480  0
+inet_diag              24576  2 tcp_diag,udp_diag
+snd_soc_skl_hda_dsp    16384  0
+snd_soc_intel_sof_board_helpers    32768  1 snd_soc_skl_hda_dsp
+snd_sof_probes         40960  0
+snd_soc_intel_hda_dsp_common    16384  1 snd_soc_intel_sof_board_helpers
+snd_hda_codec_intelhdmi    28672  1
+snd_hda_codec_hdmi     61440  1 snd_hda_codec_intelhdmi
+snd_hda_codec_conexant    36864  1
+snd_hda_codec_generic   114688  1 snd_hda_codec_conexant
+snd_soc_rt722_sdca     73728  0
+regmap_sdw_mbq         16384  1 snd_soc_rt722_sdca
+snd_soc_dmic           12288  1
+nft_ct                 32768  1
+nf_conntrack          208896  5 xt_conntrack,nf_nat,nft_ct,xt_connmark,xt_MASQUERADE
+nf_defrag_ipv6         24576  1 nf_conntrack
+nf_defrag_ipv4         12288  1 nf_conntrack
+iwlmld                368640  0
+nft_fib_inet           12288  1
+nft_fib_ipv4           12288  1 nft_fib_inet
+nft_fib_ipv6           12288  1 nft_fib_inet
+nft_fib                12288  3 nft_fib_ipv6,nft_fib_ipv4,nft_fib_inet
+nf_tables             405504  175 nft_ct,nft_compat,nft_fib_ipv6,nft_fib_ipv4,nft_chain_nat,nft_fib,nft_fib_inet
+mac80211             1847296  1 iwlmld
+intel_rapl_msr         24576  0
+intel_rapl_common      53248  1 intel_rapl_msr
+nls_iso8859_1          12288  1
+ptp                    61440  1 iwlmld
+nls_cp437              16384  1
+intel_uncore_frequency    16384  0
+vfat                   28672  1
+pps_core               32768  1 ptp
+intel_uncore_frequency_common    16384  1 intel_uncore_frequency
+libarc4                12288  1 mac80211
+fat                   114688  1 vfat
+xe                   4689920  1
+snd_hda_intel          73728  0
+snd_sof_pci_intel_ptl    12288  0
+snd_sof_pci_intel_lnl    16384  1 snd_sof_pci_intel_ptl
+snd_sof_pci_intel_mtl    36864  2 snd_sof_pci_intel_ptl,snd_sof_pci_intel_lnl
+snd_sof_intel_hda_generic    45056  3 snd_sof_pci_intel_ptl,snd_sof_pci_intel_mtl,snd_sof_pci_intel_lnl
+soundwire_intel       106496  1 snd_sof_intel_hda_generic
+snd_sof_intel_hda_sdw_bpt    24576  1 soundwire_intel
+snd_sof_intel_hda_common   221184  5 snd_sof_pci_intel_ptl,snd_sof_pci_intel_mtl,snd_sof_intel_hda_sdw_bpt,snd_sof_pci_intel_lnl,snd_sof_intel_hda_generic
+snd_soc_hdac_hda       24576  1 snd_sof_intel_hda_common
+snd_sof_intel_hda_mlink    45056  6 snd_sof_pci_intel_ptl,snd_sof_intel_hda_sdw_bpt,snd_sof_pci_intel_lnl,soundwire_intel,snd_sof_intel_hda_common,snd_sof_intel_hda_generic
+snd_sof_intel_hda      24576  2 snd_sof_intel_hda_common,snd_sof_intel_hda_generic
+soundwire_cadence      61440  1 soundwire_intel
+snd_sof_pci            24576  4 snd_sof_pci_intel_ptl,snd_sof_pci_intel_mtl,snd_sof_pci_intel_lnl,snd_sof_intel_hda_generic
+snd_sof_xtensa_dsp     16384  1 snd_sof_intel_hda_generic
+drm_gpusvm_helper      65536  1 xe
+snd_sof               540672  9 snd_sof_pci_intel_ptl,snd_sof_pci_intel_mtl,snd_sof_intel_hda_sdw_bpt,snd_sof_pci_intel_lnl,snd_sof_pci,snd_sof_intel_hda_common,snd_sof_intel_hda_generic,snd_sof_probes,snd_sof_intel_hda
+snd_sof_utils          16384  1 snd_sof
+snd_hda_ext_core       36864  5 snd_sof_intel_hda_sdw_bpt,snd_sof_intel_hda_common,snd_soc_hdac_hda,snd_sof_intel_hda_mlink,snd_sof_intel_hda
+snd_hda_codec         229376  9 snd_hda_codec_generic,snd_hda_codec_conexant,snd_hda_codec_hdmi,snd_hda_intel,snd_soc_intel_hda_dsp_common,snd_soc_hdac_hda,snd_sof_intel_hda,snd_soc_skl_hda_dsp,snd_hda_codec_intelhdmi
+cdc_mbim               20480  0
+snd_hda_core          151552  11 snd_hda_codec_generic,snd_hda_codec_conexant,snd_hda_codec_hdmi,snd_hda_intel,snd_hda_ext_core,snd_hda_codec,snd_soc_intel_hda_dsp_common,snd_sof_intel_hda_common,snd_soc_hdac_hda,snd_sof_intel_hda,snd_hda_codec_intelhdmi
+cdc_wdm                36864  1 cdc_mbim
+cdc_ncm                53248  1 cdc_mbim
+snd_intel_dspcfg       49152  4 snd_hda_intel,snd_sof,snd_sof_intel_hda_common,snd_sof_intel_hda_generic
+cdc_ether              28672  1 cdc_ncm
+snd_intel_sdw_acpi     16384  2 snd_intel_dspcfg,snd_sof_intel_hda_generic
+usbnet                 69632  3 cdc_mbim,cdc_ncm,cdc_ether
+snd_soc_acpi_intel_match   147456  5 snd_sof_pci_intel_ptl,snd_sof_pci_intel_mtl,snd_sof_pci_intel_lnl,snd_soc_intel_sof_board_helpers,snd_sof_intel_hda_generic
+snd_soc_acpi_intel_sdca_quirks    12288  1 snd_soc_acpi_intel_match
+soundwire_generic_allocation    20480  1 soundwire_intel
+snd_soc_sdw_utils     163840  1 snd_sof_intel_hda_generic
+snd_soc_acpi           16384  2 snd_soc_acpi_intel_match,snd_sof_intel_hda_generic
+soundwire_bus        1216512  6 regmap_sdw_mbq,soundwire_intel,snd_soc_sdw_utils,soundwire_generic_allocation,soundwire_cadence,snd_soc_rt722_sdca
+iwlwifi               602112  1 iwlmld
+snd_soc_sdca          155648  2 snd_soc_acpi_intel_sdca_quirks,soundwire_bus
+snd_usb_audio         655360  0
+ofpart                 16384  0
+cmdlinepart            16384  0
+spi_nor               196608  0
+snd_soc_core          471040  11 soundwire_intel,snd_sof,snd_soc_intel_sof_board_helpers,snd_soc_sdca,snd_sof_intel_hda_common,snd_soc_sdw_utils,snd_soc_hdac_hda,snd_soc_rt722_sdca,snd_sof_probes,snd_soc_dmic,snd_soc_skl_hda_dsp
+mtd                   118784  4 spi_nor,cmdlinepart,ofpart
+iTCO_wdt               16384  0
+snd_ump                36864  1 snd_usb_audio
+intel_pmc_bxt          16384  1 iTCO_wdt
+watchdog               49152  1 iTCO_wdt
+snd_usbmidi_lib        53248  1 snd_usb_audio
+snd_hwdep              24576  2 snd_usb_audio,snd_hda_codec
+snd_compress           40960  2 snd_soc_core,snd_sof_probes
+x86_pkg_temp_thermal    16384  0
+btusb                  90112  0
+snd_rawmidi            57344  2 snd_usbmidi_lib,snd_ump
+intel_powerclamp       20480  0
+ac97_bus               12288  1 snd_soc_core
+snd_pcm_dmaengine      20480  1 snd_soc_core
+coretemp               24576  0
+btrtl                  32768  1 btusb
+snd_seq_device         20480  2 snd_ump,snd_rawmidi
+mei_gsc_proxy          16384  0
+gpu_sched              77824  1 xe
+snd_pcm               212992  15 snd_hda_codec_hdmi,snd_hda_intel,snd_usb_audio,snd_hda_codec,soundwire_intel,snd_sof,snd_soc_sdca,snd_sof_intel_hda_common,snd_compress,snd_sof_intel_hda_generic,snd_soc_core,snd_sof_utils,snd_soc_rt722_sdca,snd_hda_core,snd_pcm_dmaengine
+btintel                77824  1 btusb
+aesni_intel           102400  0
+wmi_bmof               12288  0
+drm_gpuvm              57344  1 xe
+btmtk                  40960  1 btusb
+cfg80211             1650688  3 iwlmld,iwlwifi,mac80211
+gf128mul               16384  1 aesni_intel
+btbcm                  28672  1 btusb
+drm_buddy              12288  1 xe
+intel_cstate           20480  0
+drm_ttm_helper         20480  1 xe
+snd_timer              57344  1 snd_pcm
+intel_uncore          290816  0
+bluetooth            1228800  6 btrtl,btmtk,btintel,btbcm,btusb
+ttm                   139264  2 drm_ttm_helper,xe
+snd                   163840  19 snd_hda_codec_generic,snd_hda_codec_conexant,snd_seq_device,snd_hda_codec_hdmi,snd_hwdep,snd_hda_intel,snd_usb_audio,snd_usbmidi_lib,snd_hda_codec,snd_sof,snd_soc_sdca,snd_timer,snd_compress,snd_soc_sdw_utils,snd_soc_hdac_hda,snd_soc_core,snd_ump,snd_pcm,snd_rawmidi
+r8152                 184320  0
+rtc_cmos               28672  0
+spi_intel_pci          12288  0
+drm_exec               20480  2 drm_gpuvm,xe
+i2c_i801               40960  0
+mii                    20480  2 usbnet,r8152
+drm_suballoc_helper    20480  1 xe
+spi_intel              40960  1 spi_intel_pci
+soundcore              20480  1 snd
+mc                     98304  1 snd_usb_audio
+i2c_smbus              20480  1 i2c_i801
+crc8                   12288  1 soundwire_cadence
+drm_display_helper    356352  1 xe
+i2c_mux                20480  1 i2c_i801
+cdc_acm                49152  0
+ecdh_generic           20480  1 bluetooth
+evdev                  32768  3
+mei_me                 65536  1
+intel_lpss_pci         28672  0
+rfkill                 45056  3 bluetooth,cfg80211
+issei_heci             20480  0
+cec                    90112  2 drm_display_helper,xe
+mousedev               28672  0
+intel_lpss             12288  1 intel_lpss_pci
+onboard_usb_dev        32768  0
+intel_pmc_core        188416  0
+mei                   217088  3 mei_gsc_proxy,mei_me
+idma64                 24576  0
+issei                  57344  1 issei_heci
+i2c_algo_bit           24576  1 xe
+virt_dma               16384  1 idma64
+mac_hid                16384  0
+intel_vpu             401408  0
+video                  81920  1 xe
+tiny_power_button      12288  0
+joydev                 28672  0
+igen6_edac             45056  0
+pmt_telemetry          20480  1 intel_pmc_core
+pmt_discovery          20480  1 pmt_telemetry
+fan                    28672  0
+edac_core             106496  1 igen6_edac
+thermal                28672  0
+pmt_class              20480  2 pmt_telemetry,pmt_discovery
+wmi                    45056  2 video,wmi_bmof
+button                 28672  0
+intel_pmc_ssram_telemetry    20480  1 intel_pmc_core
+hid_glorious           12288  0
+intel_pmc_pwrm_telemetry    16384  1 intel_pmc_ssram_telemetry
+intel_hid              36864  0
+sch_fq_codel           28672  17
+intel_vsec             28672  4 intel_pmc_ssram_telemetry,intel_pmc_pwrm_telemetry,pmt_telemetry,xe
+apple_mfi_fastcharge    16384  0
+pinctrl_intel_platform    12288  0
+acpi_tad               28672  1
+acpi_pad               28672  0
+sparse_keymap          12288  1 intel_hid
+kvm_intel             450560  0
+kvm                  1490944  1 kvm_intel
+fuse                  323584  1
+atkbd                  40960  0
+libps2                 24576  1 atkbd
+loop                   45056  0
+serio                  32768  1 atkbd
+irqbypass              16384  1 kvm
+vivaldi_fmap           12288  1 atkbd
+zram                   81920  1
+842_decompress         16384  1 zram
+842_compress           24576  1 zram
+lz4hc_compress         20480  1 zram
+dmi_sysfs              28672  0
+ext4                 1253376  1
+crc16                  12288  2 bluetooth,ext4
+mbcache                20480  1 ext4
+jbd2                  217088  1 ext4
+dm_crypt               69632  1
+aes                    32768  1
+encrypted_keys         36864  1 dm_crypt
+trusted                53248  2 encrypted_keys,dm_crypt
+asn1_encoder           16384  1 trusted
+tee                    61440  1 trusted
+aead                   20480  4 dm_crypt,mac80211,aesni_intel,aes
+input_leds             16384  0
+hid_apple              32768  0
+hid_generic            12288  0
+usbhid                 94208  0
+hid                   303104  5 usbhid,hid_apple,hid_glorious,snd_soc_sdca,hid_generic
+nvme                   77824  2
+r8169                 159744  0
+nvme_core             286720  3 nvme
+realtek                77824  2
+phy_package            20480  1 realtek
+mdio_devres            12288  1 r8169
+of_mdio                24576  1 mdio_devres
+fixed_phy              16384  1 of_mdio
+fwnode_mdio            16384  1 of_mdio
+libphy                245760  7 r8169,mdio_devres,fwnode_mdio,of_mdio,realtek,phy_package,fixed_phy
+xhci_pci               24576  0
+nvme_keyring           20480  1 nvme_core
+thunderbolt           626688  0
+xhci_hcd              454656  1 xhci_pci
+led_class              32768  5 snd_hda_codec_generic,iwlmld,input_leds,libphy,hid_apple
+nvme_auth              36864  1 nvme_core
+mdio_bus               28672  5 r8169,libphy,of_mdio,realtek,phy_package
+dm_mod                245760  3 dm_crypt
+tun                    81920  32
+af_packet              69632  2
+configfs               69632  3 thunderbolt,xe
+efivarfs               40960  1
+autofs4                65536  0

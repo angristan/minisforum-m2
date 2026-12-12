@@ -1,0 +1,19 @@
+PK:
+  Platform Key
+KEK:
+  Microsoft RSA Devices Root CA 2021
+  Microsoft Corporation Third Party Marketplace Root
+  Key Exchange Key
+  Microsoft Corporation Third Party Marketplace Root
+  Microsoft RSA Devices Root CA 2021
+DB:
+  Microsoft RSA Devices Root CA 2021
+  Microsoft Root Certificate Authority 2010
+  Microsoft Corporation Third Party Marketplace Root
+  Microsoft Root Certificate Authority 2010
+  Database Key
+  Microsoft Corporation Third Party Marketplace Root
+  Microsoft Root Certificate Authority 2010
+  Microsoft RSA Devices Root CA 2021
+  Microsoft RSA Devices Root CA 2021
+  Microsoft Root Certificate Authority 2010

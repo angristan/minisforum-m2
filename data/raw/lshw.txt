@@ -1,0 +1,453 @@
+computer
+    description: Mini PC
+    product: M2 (MGPTBNB)
+    vendor: Micro Computer (HK) Tech Limited
+    version: V1.1
+    serial: [REMOVED]
+    width: 64 bits
+    capabilities: smbios-3.8.0 dmi-3.8.0 smp vsyscall32
+    configuration: boot=normal chassis=mini family=AI Mini sku=MGPTBNB uuid=[REMOVED]
+  *-core
+       description: Motherboard
+       product: PTBNB
+       vendor: Meigao Innovation Technology (Shen Zhen) Co., Ltd
+       physical id: 0
+       version: V1.1
+       serial: [REMOVED]
+       slot: Default string
+     *-firmware
+          description: BIOS
+          vendor: American Megatrends International, LLC.
+          physical id: 0
+          version: PB19V1.14
+          date: 03/26/2026
+          size: 64KiB
+          capacity: 14MiB
+          capabilities: pci upgrade shadowing cdboot bootselect socketedrom edd acpi biosbootspecification uefi
+     *-memory
+          description: System Memory
+          physical id: 12
+          slot: System board or motherboard
+          size: 32GiB
+        *-bank:0
+             description: [empty]
+             physical id: 0
+             slot: Controller0-ChannelA-DIMM0
+        *-bank:1
+             description: SODIMM Synchronous 5600 MHz (0.2 ns)
+             product: CT32G56C46S5.C8BA
+             vendor: Micron Technology
+             physical id: 1
+             serial: [REMOVED]
+             slot: Controller1-ChannelA-DIMM0
+             size: 32GiB
+             width: 64 bits
+             clock: 1305MHz (0.8ns)
+     *-cache:0
+          description: L1 cache
+          physical id: 32
+          slot: L1 Cache
+          size: 1600KiB
+          capacity: 1600KiB
+          capabilities: synchronous internal write-back unified
+          configuration: level=1
+     *-cache:1
+          description: L2 cache
+          physical id: 33
+          slot: L2 Cache
+          size: 24MiB
+          capacity: 24MiB
+          capabilities: synchronous internal write-back unified
+          configuration: level=2
+     *-cache:2
+          description: L3 cache
+          physical id: 34
+          slot: L3 Cache
+          size: 18MiB
+          capacity: 18MiB
+          capabilities: synchronous internal write-back unified
+          configuration: level=3
+     *-cpu
+          description: CPU
+          product: Intel(R) Core(TM) Ultra 7 356H
+          vendor: Intel Corp.
+          physical id: 35
+          bus info: cpu@0
+          version: 6.204.2
+          serial: [REMOVED]
+          slot: U3E1
+          size: 400MHz
+          capacity: 4700MHz
+          width: 64 bits
+          clock: 100MHz
+          capabilities: lm fpu fpu_exception wp vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp x86-64 constant_tsc art arch_perfmon bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdt_a rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect user_shstk avx_vnni lass fred lam wbnoinvd dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid bus_lock_detect movdiri movdir64b fsrm md_clear serialize arch_lbr ibt flush_l1d arch_capabilities cpufreq
+          configuration: cores=16 enabledcores=16 microcode=285 threads=16
+     *-pci
+          physical id: 100
+          bus info: pci@0000:00:00.0
+          version: 0f
+          width: 32 bits
+          clock: 33MHz
+          configuration: driver=igen6_edac
+          resources: irq:0
+        *-display
+             physical id: 2
+             bus info: pci@0000:00:02.0
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pciexpress msi pm bus_master cap_list rom
+             configuration: driver=xe latency=0
+             resources: iomemory:980-97f iomemory:800-7ff irq:201 memory:9810000000-9810ffffff memory:8000000000-800fffffff memory:c0000-dffff memory:9815000000-981bffffff
+        *-pci:0
+             physical id: 6
+             bus info: pci@0000:00:06.0
+             version: 00
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:126 memory:8c500000-8c5fffff
+           *-nvme
+                description: NVMe device
+                product: KINGSTON OM8TAP41024K1-A00
+                physical id: 0
+                bus info: pci@0000:01:00.0
+                logical name: /dev/nvme0
+                version: P4ER3B31
+                serial: [REMOVED]
+                width: 64 bits
+                clock: 33MHz
+                capabilities: nvme pm msi pciexpress msix bus_master cap_list
+                configuration: driver=nvme latency=0 nqn=nqn.2020-04.com.kingston:nvme:nvm-subsystem-sn-[REDACTED] state=live
+                resources: irq:16 memory:8c500000-8c503fff
+              *-namespace:0
+                   description: NVMe disk
+                   physical id: 0
+                   logical name: hwmon0
+              *-namespace:1
+                   description: NVMe disk
+                   physical id: 2
+                   logical name: /dev/ng0n1
+              *-namespace:2
+                   description: NVMe disk
+                   physical id: 1
+                   bus info: nvme@0:1
+                   logical name: /dev/nvme0n1
+                   size: 953GiB (1024GB)
+                   capabilities: gpt-1.00 partitioned partitioned:gpt
+                   configuration: guid=[UUID REDACTED] logicalsectorsize=512 sectorsize=512 wwid=eui.[REDACTED]
+                 *-volume:0 UNCLAIMED
+                      description: Windows FAT volume
+                      vendor: mkfs.fat
+                      physical id: 1
+                      bus info: nvme@0:1,1
+                      version: FAT32
+                      serial: [REMOVED]
+                      size: 1022MiB
+                      capacity: 1023MiB
+                      capabilities: boot fat initialized
+                      configuration: FATs=2 filesystem=fat name=host-boot
+                 *-volume:1
+                      description: EFI partition
+                      physical id: 2
+                      bus info: nvme@0:1,2
+                      logical name: /dev/nvme0n1p2
+                      serial: [REMOVED]
+                      size: 952GiB
+                      capacity: 952GiB
+                      width: 2389963496 bits
+                      capabilities: encrypted luks initialized
+                      configuration: bits=15274865384 filesystem=luks hash=sha256 name=host-root-luks version=2
+        *-pci:1
+             physical id: 7
+             bus info: pci@0000:00:07.0
+             version: 00
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:127 ioport:5000(size=16384) memory:84000000-8bffffff ioport:8010000000(size=103079215104)
+        *-generic:0
+             physical id: a
+             bus info: pci@0000:00:0a.0
+             version: 0f
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pciexpress msi pm cap_list
+             configuration: driver=intel_vsec latency=0
+             resources: iomemory:980-97f irq:0 memory:98142e0000-98142effff
+        *-generic:1
+             physical id: b
+             bus info: pci@0000:00:0b.0
+             version: 0f
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi pciexpress bus_master cap_list
+             configuration: driver=intel_vpu latency=0
+             resources: iomemory:980-97f iomemory:980-97f irq:131 memory:9812000000-9813ffffff memory:98142fe000-98142fefff
+        *-usb:0
+             physical id: d
+             bus info: pci@0000:00:0d.0
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi bus_master cap_list
+             configuration: driver=xhci_hcd latency=0
+             resources: iomemory:980-97f irq:151 memory:98142d0000-98142dffff
+           *-usbhost:0
+                product: xHCI Host Controller
+                vendor: Linux 7.3.8 xhci-hcd
+                physical id: 0
+                bus info: usb@1
+                logical name: usb1
+                version: 7.03
+                capabilities: usb-2.00
+                configuration: driver=hub slots=1 speed=480Mbit/s
+           *-usbhost:1
+                product: xHCI Host Controller
+                vendor: Linux 7.3.8 xhci-hcd
+                physical id: 1
+                bus info: usb@2
+                logical name: usb2
+                version: 7.03
+                capabilities: usb-3.10
+                configuration: driver=hub slots=4 speed=10000Mbit/s
+        *-usb:1
+             physical id: d.3
+             bus info: pci@0000:00:0d.3
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi msix bus_master cap_list
+             configuration: driver=thunderbolt latency=0
+             resources: iomemory:980-97f iomemory:980-97f irq:16 memory:9814280000-98142bffff memory:98142fd000-98142fdfff
+        *-usb:2
+             physical id: 14
+             bus info: pci@0000:00:14.0
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi cap_list
+             configuration: driver=xhci_hcd latency=0
+             resources: iomemory:980-97f irq:159 memory:98142c0000-98142cffff
+           *-usbhost:0
+                product: xHCI Host Controller
+                vendor: Linux 7.3.8 xhci-hcd
+                physical id: 0
+                bus info: usb@3
+                logical name: usb3
+                version: 7.03
+                capabilities: usb-2.00
+                configuration: driver=hub slots=10 speed=480Mbit/s
+              *-usb
+                   description: Bluetooth wireless interface
+                   physical id: 8
+                   bus info: usb@3:8
+                   version: 0.00
+                   capabilities: bluetooth usb-2.00
+                   configuration: driver=btusb maxpower=100mA speed=12Mbit/s
+           *-usbhost:1
+                product: xHCI Host Controller
+                vendor: Linux 7.3.8 xhci-hcd
+                physical id: 1
+                bus info: usb@4
+                logical name: usb4
+                version: 7.03
+                capabilities: usb-3.10
+                configuration: driver=hub slots=2 speed=10000Mbit/s
+        *-memory
+             physical id: 14.2
+             bus info: pci@0000:00:14.2
+             version: 00
+             width: 64 bits
+             clock: 33MHz (30.3ns)
+             capabilities: pm cap_list
+             configuration: driver=intel_pmc_ssram_telemetry latency=0
+             resources: iomemory:980-97f iomemory:980-97f irq:0 memory:98142f0000-98142f7fff memory:98142fc000-98142fcfff
+        *-serial:0
+             physical id: 15
+             bus info: pci@0000:00:15.0
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm bus_master cap_list
+             configuration: driver=intel-lpss latency=0
+             resources: irq:27 memory:9811000000-9811000fff
+        *-communication:0
+             physical id: 16
+             bus info: pci@0000:00:16.0
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi bus_master cap_list
+             configuration: driver=mei_me latency=0
+             resources: iomemory:980-97f irq:133 memory:98142fa000-98142fafff
+        *-communication:1
+             physical id: 18
+             bus info: pci@0000:00:18.0
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi bus_master cap_list
+             configuration: driver=issei_heci latency=0
+             resources: iomemory:980-97f irq:132 memory:98142f9000-98142f9fff
+        *-pci:2
+             physical id: 1c
+             bus info: pci@0000:00:1c.0
+             version: 00
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:128 ioport:4000(size=4096) memory:8c400000-8c4fffff
+           *-network
+                description: Ethernet interface
+                physical id: 0
+                bus info: pci@0000:2c:00.0
+                logical name: enp44s0
+                version: 0c
+                serial: [REMOVED]
+                size: 2500Mbit/s
+                capacity: 2500Mbit/s
+                width: 64 bits
+                clock: 33MHz
+                capabilities: pm msi pciexpress msix vpd bus_master cap_list ethernet physical tp mii 10bt 10bt-fd 100bt 100bt-fd 1000bt-fd 2500bt-fd autonegotiation
+                configuration: autonegotiation=on broadcast=yes driver=r8169 driverversion=7.3.8 duplex=full firmware=rtl8125d-2_0.0.4 12/10/24 ip=[REMOVED] latency=0 link=yes multicast=yes port=twisted pair speed=2.5Gbit/s
+                resources: irq:16 ioport:4000(size=256) memory:8c400000-8c40ffff memory:8c410000-8c413fff
+        *-pci:3
+             physical id: 1c.1
+             bus info: pci@0000:00:1c.1
+             version: 00
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:129 ioport:3000(size=4096) memory:8c300000-8c3fffff
+           *-network
+                description: Ethernet interface
+                physical id: 0
+                bus info: pci@0000:2d:00.0
+                logical name: enp45s0
+                version: 0c
+                serial: [REMOVED]
+                capacity: 2500Mbit/s
+                width: 64 bits
+                clock: 33MHz
+                capabilities: pm msi pciexpress msix vpd bus_master cap_list ethernet physical tp mii 10bt 10bt-fd 100bt 100bt-fd 1000bt-fd 2500bt-fd autonegotiation
+                configuration: autonegotiation=on broadcast=yes driver=r8169 driverversion=7.3.8 firmware=rtl8125d-2_0.0.4 12/10/24 latency=0 link=no multicast=yes port=twisted pair
+                resources: irq:17 ioport:3000(size=256) memory:8c300000-8c30ffff memory:8c310000-8c313fff
+        *-pci:4
+             physical id: 1c.3
+             bus info: pci@0000:00:1c.3
+             version: 00
+             width: 32 bits
+             clock: 33MHz
+             capabilities: pci pciexpress msi pm bus_master cap_list
+             configuration: driver=pcieport
+             resources: irq:130 memory:8c200000-8c2fffff
+           *-network DISABLED
+                description: Ethernet interface
+                physical id: 0
+                bus info: pci@0000:2e:00.0
+                logical name: wlp46s0f0
+                version: 1a
+                serial: [REMOVED]
+                width: 64 bits
+                clock: 33MHz
+                capabilities: pm msi pciexpress msix bus_master cap_list ethernet physical
+                configuration: broadcast=yes driver=iwlwifi driverversion=7.3.8 firmware=107.1b444747.0 gl-c0-fm-c0-c107 latency=0 link=no multicast=yes
+                resources: irq:19 memory:8c200000-8c203fff
+        *-isa
+             physical id: 1f
+             bus info: pci@0000:00:1f.0
+             version: 00
+             width: 32 bits
+             clock: 33MHz
+             capabilities: isa bus_master
+             configuration: latency=0
+        *-multimedia
+             description: sofhdadsp
+             physical id: 1f.3
+             bus info: pci@0000:00:1f.3
+             logical name: card1
+             logical name: /dev/snd/controlC1
+             logical name: /dev/snd/hwC1D0
+             logical name: /dev/snd/hwC1D2
+             logical name: /dev/snd/pcmC1D0c
+             logical name: /dev/snd/pcmC1D0p
+             logical name: /dev/snd/pcmC1D31p
+             logical name: /dev/snd/pcmC1D3p
+             logical name: /dev/snd/pcmC1D4p
+             logical name: /dev/snd/pcmC1D5p
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             capabilities: pm msi bus_master cap_list
+             configuration: driver=sof-audio-pci-intel-ptl latency=32
+             resources: iomemory:980-97f iomemory:980-97f irq:202 memory:9814200000-981427ffff memory:9814000000-98141fffff
+        *-serial:1
+             physical id: 1f.4
+             bus info: pci@0000:00:1f.4
+             version: 00
+             width: 64 bits
+             clock: 33MHz
+             configuration: driver=i801_smbus latency=0
+             resources: iomemory:980-97f irq:18 memory:98142f8000-98142f80ff ioport:efa0(size=32)
+        *-serial:2
+             physical id: 1f.5
+             bus info: pci@0000:00:1f.5
+             version: 00
+             width: 32 bits
+             clock: 33MHz
+             configuration: driver=intel-spi latency=0
+             resources: irq:0 memory:80800000-80800fff
+  *-input:0
+       product: Intel HID events
+       physical id: 1
+       logical name: input10
+       logical name: /dev/input/event7
+       capabilities: platform
+  *-input:1
+       product: Sleep Button
+       physical id: 2
+       logical name: input12
+       logical name: /dev/input/event9
+       capabilities: platform
+  *-input:2
+       product: Power Button
+       physical id: 3
+       logical name: input13
+       logical name: /dev/input/event10
+       capabilities: platform
+  *-input:3
+       product: Video Bus
+       physical id: 4
+       logical name: input16
+       logical name: /dev/input/event12
+       capabilities: platform
+  *-input:4
+       product: sof-hda-dsp Mic
+       physical id: 5
+       logical name: input17
+       logical name: /dev/input/event13
+  *-input:5
+       product: sof-hda-dsp Headphone
+       physical id: 6
+       logical name: input18
+       logical name: /dev/input/event14
+  *-input:6
+       product: sof-hda-dsp HDMI/DP,pcm=3
+       physical id: 7
+       logical name: input19
+       logical name: /dev/input/event15
+  *-input:7
+       product: sof-hda-dsp HDMI/DP,pcm=4
+       physical id: 8
+       logical name: input20
+       logical name: /dev/input/event16
+  *-input:8
+       product: sof-hda-dsp HDMI/DP,pcm=5
+       physical id: 9
+       logical name: input21
+       logical name: /dev/input/event17

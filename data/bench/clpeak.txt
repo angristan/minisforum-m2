@@ -1,0 +1,247 @@
+Backend: OpenCL
+  Platform 0: Intel(R) OpenCL Graphics (integrated)
+    Device 0: Intel(R) Graphics
+      Driver version   : 26.40.040196
+      Compute units    : 32
+      Clock frequency  : 2450 MHz
+
+      Single-precision compute
+        float    : 2.49 TFLOPS
+        float2   : 2.49 TFLOPS
+        float4   : 2.47 TFLOPS
+        float8   : 2.46 TFLOPS
+        float16  : 2.45 TFLOPS
+
+      Half-precision compute
+        half     : 4.90 TFLOPS
+        half2    : 4.89 TFLOPS
+        half4    : 4.89 TFLOPS
+        half8    : 4.82 TFLOPS
+        half16   : 4.79 TFLOPS
+
+      Double-precision compute
+        double   : 156 GFLOPS
+        double2  : 156 GFLOPS
+        double4  : 156 GFLOPS
+        double8  : 155 GFLOPS
+        double16 : 155 GFLOPS
+
+      Mixed-precision compute fp16xfp16+fp32
+        mp       : 2.44 TFLOPS
+        mp2      : 2.44 TFLOPS
+        mp4      : 2.43 TFLOPS
+        mp8      : 2.42 TFLOPS
+        mp16     : 2.36 TFLOPS
+
+      Integer compute
+        int      : 825 GOPS
+        int2     : 830 GOPS
+        int4     : 830 GOPS
+        int8     : 830 GOPS
+        int16    : 830 GOPS
+
+      Integer compute Fast 24bit
+        int      : 829 GOPS
+        int2     : 830 GOPS
+        int4     : 830 GOPS
+        int8     : 828 GOPS
+        int16    : 823 GOPS
+
+      Integer char (8bit) compute
+        char     : 4.78 TOPS
+        char2    : 4.69 TOPS
+        char4    : 4.70 TOPS
+        char8    : 4.67 TOPS
+        char16   : 4.63 TOPS
+
+      Integer short (16bit) compute
+        short    : 4.74 TOPS
+        short2   : 4.69 TOPS
+        short4   : 4.71 TOPS
+        short8   : 4.67 TOPS
+        short16  : 4.68 TOPS
+
+      INT8 dot-product compute
+        int8_dp  : 9.66 TOPS
+        int8_dp2 : 9.18 TOPS
+        int8_dp4 : 8.85 TOPS
+        int8_dp8 : 9.44 TOPS
+        int8_dp16 : 9.19 TOPS
+
+      Global memory bandwidth
+        float    : 39.0 GB/s
+        float2   : 40.3 GB/s
+        float4   : 40.3 GB/s
+        float8   : 41.9 GB/s
+        float16  : 42.2 GB/s
+
+      Local memory bandwidth
+        float    : 529 GB/s
+        float2   : 803 GB/s
+        float4   : 1.02 TB/s
+        float8   : 736 GB/s
+
+      Image memory bandwidth
+        float4   : 41.6 GB/s
+
+      Transfer bandwidth
+        h2d_pinned : 17.4 GB/s
+        d2h_pinned : 17.2 GB/s
+
+      Kernel launch latency
+        dispatch : 2.13 us
+        roundtrip : 20.8 us
+
+Backend: CPU
+  Device 0: Intel(R) Core(TM) Ultra 7 356H
+    Vendor           : GenuineIntel
+    ISA              : AVX2+FMA
+    Cores            : 16 threads / 16 cores
+    ST core          : P-core, cpu2
+    Clock            : 4700 MHz
+    L1d              : 576 KB (48 KB x 4 + 32 KB x 12)
+    L2               : 24 MB (4 MB x 3 + 3 MB x 4)
+    L3               : 18 MB
+    RAM              : 30.9 GB
+
+    Single-precision compute [SSE2]
+      float ST : 52.0 GFLOPS
+      float MT : 726 GFLOPS
+
+    Single-precision compute [AVX2+FMA]
+      float ST : 131 GFLOPS
+      float MT : 1.74 TFLOPS
+
+    Double-precision compute [SSE2]
+      double ST : 26.1 GFLOPS
+      double MT : 363 GFLOPS
+
+    Double-precision compute [AVX2+FMA]
+      double ST : 65.2 GFLOPS
+      double MT : 869 GFLOPS
+
+    Divide and square-root throughput [SSE2]
+      fdiv fp32 ST : 7.76 GFLOPS
+      fdiv fp32 MT : 61.1 GFLOPS
+      fdiv fp64 ST : 2.26 GFLOPS
+      fdiv fp64 MT : 18.6 GFLOPS
+      fsqrt fp32 ST : 4.60 GFLOPS
+      fsqrt fp32 MT : 44.0 GFLOPS
+      fsqrt fp64 ST : 1.34 GFLOPS
+      fsqrt fp64 MT : 11.8 GFLOPS
+
+    Divide and square-root throughput [AVX2]
+      fdiv fp32 ST : 15.6 GFLOPS
+      fdiv fp32 MT : 92.8 GFLOPS
+      fdiv fp64 ST : 4.54 GFLOPS
+      fdiv fp64 MT : 27.7 GFLOPS
+      fsqrt fp32 ST : 9.21 GFLOPS
+      fsqrt fp32 MT : 62.2 GFLOPS
+      fsqrt fp64 ST : 2.70 GFLOPS
+      fsqrt fp64 MT : 17.2 GFLOPS
+
+    Integer compute [SSE2]
+      int ST   : 8.26 GOPS
+      int MT   : 116 GOPS
+
+    Integer compute [SSE4.2]
+      int ST   : 29.6 GOPS
+      int MT   : 528 GOPS
+
+    Integer compute [AVX2+FMA]
+      int ST   : 59.1 GOPS
+      int MT   : 672 GOPS
+
+    Integer dot-product compute [AVX-VNNI]
+      int8_dp ST : 523 GOPS
+      int8_dp MT : 5.98 TOPS
+      int16_dp ST : 260 GOPS
+      int16_dp MT : 3.32 TOPS
+
+    Integer dot-product compute [AVX-VNNI-INT8]
+      int8_dp ST : 523 GOPS
+      int8_dp MT : 5.97 TOPS
+
+    Integer dot-product compute [AVX-VNNI-INT16]
+      int16_dp ST : 259 GOPS
+      int16_dp MT : 3.32 TOPS
+
+    Integer divide compute u64
+      u64 ST   : 383 MOPS
+      u64 MT   : 4.82 GOPS
+
+    AES-128 encrypt [AES-NI]
+      aes ST   : 12.3 GB/s
+      aes MT   : 160 GB/s
+
+    SHA-256 hash [SHA-NI]
+      sha256 ST : 4.35 GB/s
+      sha256 MT : 66.4 GB/s
+
+    CRC32-C checksum [SSE4.2]
+      crc32c ST : 30.3 GB/s
+      crc32c MT : 429 GB/s
+
+    String scan [SSE2]
+      byte_scan ST : 63.6 GB/s
+      byte_scan MT : 749 GB/s
+
+    String scan [SSE4.2 PCMPISTRI]
+      byte_scan ST : 21.1 GB/s
+      byte_scan MT : 205 GB/s
+
+    String scan [AVX2]
+      byte_scan ST : 133 GB/s
+      byte_scan MT : 1.52 TB/s
+
+    UTF-8 validate [SSSE3]
+      utf8 ST  : 13.9 GB/s
+      utf8 MT  : 176 GB/s
+
+    UTF-8 validate [AVX2]
+      utf8 ST  : 25.4 GB/s
+      utf8 MT  : 192 GB/s
+
+    DRAM bandwidth
+      read     : 56.3 GB/s
+      copy     : 29.4 GB/s
+      triad    : 29.0 GB/s
+
+    Cache bandwidth (read)
+      L1 ST    : 301 GB/s
+      L1 MT    : 2.85 TB/s
+      L2 ST    : 123 GB/s
+      L2 MT    : 1.53 TB/s
+      L3 ST    : 46.1 GB/s
+      L3 MT    : 292 GB/s
+
+    L1 bandwidth (write / copy)
+      write ST : 267 GB/s
+      write MT : 2.24 TB/s
+      copy ST  : 525 GB/s
+      copy MT  : 4.24 TB/s
+
+    Memory latency (pointer-chase)
+      L1       : 0.96 ns
+      L2       : 5.18 ns
+      L3       : 13.4 ns
+      DRAM     : 165 ns
+      DRAM linear : 4.07 ns
+      DRAM x8     : 18.9 ns
+      DRAM x32    : 7.04 ns
+      TLB miss    : 10.9 ns
+
+    Atomic fetch-add latency
+      uncontended ST : 7.23 ns
+      contended MT   : 29.6 ns
+
+    Branch mispredict penalty
+      predicted : 0.30 ns
+      random    : 3.33 ns
+      penalty   : 6.07 ns
+
+    Store-to-load forwarding
+      st->ld ST : 0.53 ns
+
+LiteRT: LiteRT library (libLiteRt) not found
+ONNX: onnxruntime library not found

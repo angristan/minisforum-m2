@@ -1,0 +1,23 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='398' viewBox='0 0 860 398'>
+<rect width='860' height='398' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Single-thread memory bandwidth</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>tinymembench, one thread pinned to cpu0 (P) or cpu4 (E), DDR5-5600 single channel</text>
+<text x='232.0' y='97.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>memcpy, P-core</text>
+<rect x='242.0' y='80' width='299.5' height='26' rx='3' fill='#2563eb'/>
+<text x='549.5' y='97.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>20.2 GB/s</text>
+<text x='232.0' y='133.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>memcpy, E-core</text>
+<rect x='242.0' y='116' width='191.9' height='26' rx='3' fill='#16a34a'/>
+<text x='441.9' y='133.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>12.9 GB/s</text>
+<text x='232.0' y='179.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>memset, P-core</text>
+<rect x='242.0' y='162' width='513.0' height='26' rx='3' fill='#2563eb'/>
+<text x='763.0' y='179.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>34.6 GB/s</text>
+<text x='232.0' y='215.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>memset, E-core</text>
+<rect x='242.0' y='198' width='346.5' height='26' rx='3' fill='#16a34a'/>
+<text x='596.5' y='215.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>23.4 GB/s</text>
+<text x='232.0' y='261.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>SSE2 non-temporal copy, P-core</text>
+<rect x='242.0' y='244' width='255.5' height='26' rx='3' fill='#2563eb'/>
+<text x='505.5' y='261.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>17.2 GB/s</text>
+<text x='232.0' y='297.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>SSE2 non-temporal copy, E-core</text>
+<rect x='242.0' y='280' width='187.2' height='26' rx='3' fill='#16a34a'/>
+<text x='437.2' y='297.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>12.6 GB/s</text>
+</svg>

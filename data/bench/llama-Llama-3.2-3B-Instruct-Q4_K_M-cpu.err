@@ -1,0 +1,4 @@
+ggml_vulkan: Found 1 Vulkan devices:
+ggml_vulkan: 0 = Intel(R) Graphics (PTL) (Intel open-source Mesa driver) | uma: 1 | rebar: 1 | fp16: 1 | bf16: 1 | fp4: 0 | warp size: 32 | shared memory: 49152 | int dot: 1 | matrix cores: KHR_coopmat
+load_backend: loaded Vulkan backend from /nix/store/fprg86kpv4hi298ir0h5mbjkhlkfa9cw-llama-cpp-1.0.0/bin/libggml-vulkan.so
+load_backend: loaded CPU backend from /nix/store/fprg86kpv4hi298ir0h5mbjkhlkfa9cw-llama-cpp-1.0.0/bin/libggml-cpu-alderlake.so

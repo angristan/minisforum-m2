@@ -1,0 +1,71 @@
+stress-ng: debug: [114611] invoked with '/nix/store/p6vmykc7d1klwb2zhybydq843i1mcwkz-stress-ng-0.22.02/bin/stress-ng --stream 8 --stream-l3-size 64M --timeout 20 --metrics -v' by user 1000 'user'
+stress-ng: debug: [114611] stress-ng 0.22.02
+stress-ng: debug: [114611] system: Linux host 7.3.8 #1-NixOS SMP PREEMPT_DYNAMIC @1796516357 x86_64, gcc 16.2.0, glibc 2.44, little endian
+stress-ng: debug: [114611] RAM total: 30.9G, RAM free: 24.7G, swap free: 15.4G
+stress-ng: debug: [114611] temporary file path: '/home/user/m2-data/bench', filesystem type: ext4 (230688672 blocks available, /dev/dm-0)
+stress-ng: debug: [114611] CPUs have 6 idle states: C0, C1, C1E, C6S, C10, POLL
+stress-ng: debug: [114611] 16 processors online, 16 processors configured
+stress-ng: info:  [114611] setting to a 20 secs run per stressor
+stress-ng: debug: [114611] CPU data cache: L1: 32K, L2: 4096K, L3: 18432K
+stress-ng: debug: [114611] shared cache allocate: shared cache buffer size: 18432K
+stress-ng: info:  [114611] dispatching hogs: 8 stream
+stress-ng: info:  [114611] note: 16 cpus have scaling governors set to powersave and this may impact performance; setting /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor to 'performance' may improve performance
+stress-ng: debug: [114611] global: 3 settings:
+stress-ng: debug: [114611]  metrics              true 
+stress-ng: debug: [114611]  timeout              20
+stress-ng: debug: [114611]  verbose              true 
+stress-ng: debug: [114611] starting stressor
+stress-ng: debug: [114612] stream: [114612] started (instance 0 on CPU 11)
+stress-ng: debug: [114613] stream: [114613] started (instance 1 on CPU 5)
+stress-ng: debug: [114614] stream: [114614] started (instance 2 on CPU 9)
+stress-ng: debug: [114615] stream: [114615] started (instance 3 on CPU 7)
+stress-ng: debug: [114616] stream: [114616] started (instance 4 on CPU 9)
+stress-ng: debug: [114617] stream: [114617] started (instance 5 on CPU 4)
+stress-ng: debug: [114611] 8 stressors started
+stress-ng: debug: [114618] stream: [114618] started (instance 6 on CPU 9)
+stress-ng: debug: [114619] stream: [114619] started (instance 7 on CPU 5)
+stress-ng: debug: [114612] stream: 1 setting:
+stress-ng: debug: [114612]  stream-l3-size       64.0M 
+stress-ng: info:  [114612] stream: using cache size of 65536K
+stress-ng: info:  [114612] stream: stressor loosely based on a variant of the STREAM benchmark code
+stress-ng: info:  [114612] stream: do NOT submit any of these results to the STREAM benchmark results
+stress-ng: info:  [114612] stream: using 3 cache sized buffers for stream operations, total 24576K per stream instance
+stress-ng: info:  [114614] stream: memory rate: 2839.42 MB read/sec, 1892.95 MB write/sec, 248.11 double precision Mflop/sec (instance 2)
+stress-ng: info:  [114615] stream: memory rate: 2788.45 MB read/sec, 1858.97 MB write/sec, 243.66 double precision Mflop/sec (instance 3)
+stress-ng: info:  [114619] stream: memory rate: 2764.69 MB read/sec, 1843.13 MB write/sec, 241.58 double precision Mflop/sec (instance 7)
+stress-ng: info:  [114613] stream: memory rate: 2834.94 MB read/sec, 1889.96 MB write/sec, 247.72 double precision Mflop/sec (instance 1)
+stress-ng: info:  [114617] stream: memory rate: 2852.55 MB read/sec, 1901.70 MB write/sec, 249.26 double precision Mflop/sec (instance 5)
+stress-ng: info:  [114618] stream: memory rate: 2858.75 MB read/sec, 1905.84 MB write/sec, 249.80 double precision Mflop/sec (instance 6)
+stress-ng: info:  [114616] stream: memory rate: 2837.21 MB read/sec, 1891.47 MB write/sec, 247.92 double precision Mflop/sec (instance 4)
+stress-ng: info:  [114612] stream: memory rate: 2836.91 MB read/sec, 1891.27 MB write/sec, 247.89 double precision Mflop/sec (instance 0)
+stress-ng: debug: [114614] stream: [114614] exited (instance 2 on CPU 4)
+stress-ng: debug: [114615] stream: [114615] exited (instance 3 on CPU 3)
+stress-ng: debug: [114611] stream: [114614] terminated (success)
+stress-ng: debug: [114611] stream: [114615] terminated (success)
+stress-ng: debug: [114617] stream: [114617] exited (instance 5 on CPU 2)
+stress-ng: debug: [114611] stream: [114617] terminated (success)
+stress-ng: debug: [114619] stream: [114619] exited (instance 7 on CPU 5)
+stress-ng: debug: [114613] stream: [114613] exited (instance 1 on CPU 1)
+stress-ng: debug: [114611] stream: [114613] terminated (success)
+stress-ng: debug: [114611] stream: [114619] terminated (success)
+stress-ng: debug: [114618] stream: [114618] exited (instance 6 on CPU 0)
+stress-ng: debug: [114611] stream: [114618] terminated (success)
+stress-ng: debug: [114612] stream: [114612] exited (instance 0 on CPU 3)
+stress-ng: debug: [114616] stream: [114616] exited (instance 4 on CPU 2)
+stress-ng: debug: [114611] stream: [114612] terminated (success)
+stress-ng: debug: [114611] stream: [114616] terminated (success)
+stress-ng: debug: [114611] metrics-check: all stressor metrics validated and sane
+stress-ng: metrc: [114611] stressor       bogo ops real time  usr time  sys time   bogo ops/s     bogo ops/s CPU used per       RSS Max
+stress-ng: metrc: [114611]                           (secs)    (secs)    (secs)   (real time) (usr+sys time) instance (%)          (KB)
+stress-ng: metrc: [114611] stream             9325     20.01    159.64      0.13       465.95          58.36        99.79         27204
+stress-ng: metrc: [114611] miscellaneous metrics:
+stress-ng: metrc: [114611] stream              2826.28 MB per sec memory read rate (harmonic mean of 8 instances)
+stress-ng: metrc: [114611] stream              1884.19 MB per sec memory write rate (harmonic mean of 8 instances)
+stress-ng: metrc: [114611] stream               246.96 Mflop per sec (double precision) compute rate (harmonic mean of 8 instances)
+stress-ng: metrc: [114611] stream              6144.00 pages mmapped (geometric mean of 8 instances)
+stress-ng: metrc: [114611] stream                 0.00 % pages swapped (geometric mean of 8 instances)
+stress-ng: info:  [114611] skipped: 0
+stress-ng: info:  [114611] passed: 8: stream (8)
+stress-ng: info:  [114611] failed: 0
+stress-ng: info:  [114611] metrics untrustworthy: 0
+stress-ng: info:  [114611] successful run completed in 20.02 secs

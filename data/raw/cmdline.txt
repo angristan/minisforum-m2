@@ -1,0 +1,1 @@
+init=/nix/store/dbnwr39rcbjdxxc8f7931rl8ca43v6g1-nixos-system-host-26.11.20261208.4d32be5/init root=fstab loglevel=4 lsm=landlock,yama,bpf

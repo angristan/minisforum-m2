@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='860' height='274' viewBox='0 0 860 274'>
+<rect width='860' height='274' fill='white'/>
+<text x='20' y='30' font-size='18' font-weight='600' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>LLM energy efficiency (Llama 3.1 8B Q4_K_M)</text>
+<text x='20' y='50' font-size='12.5' fill='#555' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Package power from RAPL, averaged over each llama-bench run; wall power is higher</text>
+<text x='232.0' y='97.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>8B prompt, CPU, 16 threads</text>
+<rect x='242.0' y='80' width='31.1' height='26' rx='3' fill='#2563eb'/>
+<text x='281.1' y='97.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1.28 tok/J</text>
+<text x='232.0' y='133.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>8B generation, CPU, 16 threads</text>
+<rect x='242.0' y='116' width='6.9' height='26' rx='3' fill='#2563eb'/>
+<text x='256.9' y='133.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0.28 tok/J</text>
+<text x='232.0' y='169.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>8B prompt, GPU, Vulkan</text>
+<rect x='242.0' y='152' width='505.5' height='26' rx='3' fill='#7c3aed'/>
+<text x='755.5' y='169.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>20.9 tok/J</text>
+<text x='232.0' y='205.5' font-size='13' text-anchor='end' fill='#222' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>8B generation, GPU, Vulkan</text>
+<rect x='242.0' y='188' width='13.7' height='26' rx='3' fill='#7c3aed'/>
+<text x='263.7' y='205.5' font-size='13' fill='#111' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0.56 tok/J</text>
+<text x='20' y='258' font-size='11.5' fill='#666' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Package watts: CPU 53.8 (prompt) and 28.4 (generation); GPU 21.0 and 15.5.</text>
+</svg>

@@ -1,0 +1,8 @@
+test,direction,gbit_s,notes
+TCP 1 stream,into the M2,2.35,0 retransmits
+TCP 1 stream,out of the M2,2.35,0 retransmits
+TCP 4 streams,into the M2,2.35,
+TCP 4 streams,out of the M2,2.36,0 retransmits
+TCP bidirectional,into the M2,2.35,simultaneous
+TCP bidirectional,out of the M2,2.35,simultaneous
+UDP 2.4 Gbit/s,into the M2,2.39,0.0047% loss
